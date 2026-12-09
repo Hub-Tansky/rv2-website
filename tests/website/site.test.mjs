@@ -100,6 +100,14 @@ test('old links to the install section of the landing page go to the install gui
   assert.equal(movedSection(''), null);
 });
 
+test('no page recommends the original BaboViolent 2 data or calls the art placeholder (game ADR ROBO-278)', () => {
+  for (const file of [...pages, ...pages.map((page) => page.replace(/\.html$/, '.md')), 'llms.txt']) {
+    const text = read(`website/${file}`).replace(/placeholder="[^"]*"/g, '');
+    for (const old of [/Download and play/i, /placeholder art/i, /plays best with the original/i, /original game data/i, /BaboViolent2-master/i])
+      assert.doesNotMatch(text, old, file);
+  }
+});
+
 test('pages without the download button never call the API', async () => {
   let fetched = 0;
   globalThis.document = { getElementById: () => null, querySelector: () => null, querySelectorAll: () => [] };

@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 27 October 2026
+Last updated: 9 December 2026
 
 In short: Robo Violence 2 has no accounts, no analytics, no advertising, no telemetry and no crash reporting. To play online, the game servers need your IP address and see the nickname and chat messages you choose. If you submit a map, we keep your Discord user ID and username with the map, as a record of the licence you gave. We keep as little of this as possible, for as short as possible, and never sell it.
 
@@ -33,6 +33,8 @@ When you join a public server, that server asks the master server whether your I
 ### The server list
 
 When you refresh the server list, the Game connects to the master server (master.roboviolence.com), which sees your IP address while it sends you the list. The master server stores IP addresses only in the shared ban list. If you run your own game server and make it public, the master server stores and shows everyone that server's IP address, port, name and player count while the server is online.
+
+On first start, and when a new version needs new art, the Game downloads its art pack from GitHub Releases (github.com); GitHub sees your IP address while it sends the file. Start the Game with `--no-art-download` to turn this off.
 
 ### Server administration
 
@@ -93,7 +95,7 @@ We do not sell or share your personal data for advertising. Recipients are:
 
 - **Other players** on the same server see your nickname, chat messages, team and score.
 - **Anyone who runs a Robo Violence 2 server**, or any program that connects to the master server, can see the nicknames and IP addresses of a public server's last 50 players; the feature exists to issue shared bans (see section 2, Bans).
-- **Our hosting providers**, acting on our behalf: netcup GmbH (game and master servers), Backblaze (encrypted backups), GitHub (website), Cloudflare (map submissions).
+- **Our hosting providers**, acting on our behalf: netcup GmbH (game and master servers), Backblaze (encrypted backups), GitHub (website, art pack download), Cloudflare (map submissions).
 
 Anyone can run their own Robo Violence 2 server. If you join a server that is not run by us, its operator is responsible for the data it processes, and this policy does not cover it.
 
