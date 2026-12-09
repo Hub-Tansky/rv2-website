@@ -1,6 +1,6 @@
 # Install Robo Violence 2
 
-**Alpha:** in-progress experimental version with placeholder art. For now we recommend using the original [BaboViolent 2](https://github.com/Daivuk/BaboViolent2) data (choose **Download and play** on first start).
+**Alpha:** the game is in active development. On first start it downloads its art pack (about 50 MB); you can play once it finishes. There is no other data to install.
 
 [Play now](#downloads)
 
