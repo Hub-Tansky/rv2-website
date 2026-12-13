@@ -1,6 +1,6 @@
 # About Robo Violence 2
 
-Robo Violence 2 is a free top-down multiplayer arena shooter. Players drive armed balls through small arenas and play capture the flag, team deathmatch, free for all and champion against each other.
+Robo Violence 2 is a free top-down multiplayer arena shooter. Players drive armed balls through small arenas and play capture the flag, team deathmatch or free for all against each other.
 
 We continue the story of BaboViolent 2 on a modern base, with one codebase for Windows, macOS and Linux, plus game servers hosted by us or other players.
 
