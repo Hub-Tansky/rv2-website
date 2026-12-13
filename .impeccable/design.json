@@ -1,0 +1,31 @@
+{
+  "name": "Robo Violence 2 website",
+  "updated": "2026-12-11",
+  "colors": {
+    "ink": "#15191b",
+    "panel": "#1e2425",
+    "line": "#5a574e",
+    "foreground": "#e1e1e1",
+    "muted": "#a3a3a3",
+    "oil": "#0b0b0c",
+    "amber": "#ffa637",
+    "amberHover": "#ffbd69"
+  },
+  "typography": {
+    "display": { "family": "Teko", "weights": [600, 700] },
+    "body": { "family": "Barlow Semi Condensed", "weights": [500, 600] },
+    "bodySize": "17px",
+    "bodyLineHeight": 1.625,
+    "containerMax": "1200px"
+  },
+  "components": {
+    "buttonPrimary": { "background": "amber", "text": "oil" },
+    "buttonSecondary": { "background": "ink", "text": "foreground", "border": "line" },
+    "panel": { "background": "panel", "border": "line", "bevel": "10px" }
+  },
+  "homepageMedia": {
+    "scrapDeck": "website/img/art/gameplay-scrap-deck.webp",
+    "wasteland": "website/img/art/gameplay-wasteland.webp",
+    "description": "Real game captures with proposed Map C wall sprays composited for review; label as gameplay previews."
+  }
+}

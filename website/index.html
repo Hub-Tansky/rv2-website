@@ -17,10 +17,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Robo Violence 2: a blue and a red player shooting at each other in a top-down arena">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#2f7df6">
+  <meta name="theme-color" content="#15191b">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/rv2-icon.png">
-  <style>body { background: #12141b; color: #e6e8ef; }</style>
+  <link rel="preload" href="fonts/Teko-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/BarlowSemiCondensed-Medium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="img/art/gameplay-scrap-deck.webp" as="image">
+  <style>body { background: #15191b; color: #e1e1e1; }</style>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="theme.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lucide@1.49.0/dist/umd/lucide.min.js"></script>
@@ -76,78 +79,86 @@
       <a class="nav-link" href="docs.html">Docs</a>
       <a class="nav-link" href="about.html">About</a>
     </div>
+    <details class="site-language">
+      <summary aria-label="Site language: English">EN</summary>
+      <div class="site-language-option" lang="en">English</div>
+    </details>
   </nav>
 </header>
 
 <main>
-  <section class="relative overflow-hidden bg-hero">
-    <div class="pointer-events-none absolute inset-0 bg-grid bg-cell [mask-image:linear-gradient(180deg,#000_20%,transparent_90%)]" aria-hidden="true"></div>
-    <div class="site-container relative grid items-center gap-10 pb-16 pt-10 md:grid-cols-[1.15fr_0.85fr] md:pb-24 md:pt-16 xl:gap-16">
-      <div>
-        <h1 class="text-[2.5rem] font-extrabold leading-none tracking-tight sm:text-6xl xl:text-7xl">Robo Violence 2</h1>
-        <p class="mt-6 max-w-xl text-lg text-muted md:text-xl">Free top-down multiplayer arena shooter for Windows, macOS and Linux. We continue the story of BaboViolent 2.</p>
-        <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <a class="btn-primary" id="download-button" data-download href="install.html#downloads"><i data-lucide="download"></i><span data-label>Play now</span></a>
-          <a class="btn-secondary" data-download hidden href="install.html#downloads"><i data-lucide="download"></i><span data-label>Play now</span></a>
-        </div>
+  <section class="site-container pt-8 md:pt-12" id="intro">
+    <div class="plate flex flex-col gap-5 px-6 py-6 md:flex-row md:items-center md:justify-between md:px-9 md:py-8">
+      <div class="max-w-2xl">
+        <h1 class="title">Robo Violence 2</h1>
+        <p class="mt-3 text-lg leading-snug">Free top-down multiplayer arena shooter.<br>
+          No microtransactions, ads or tracking. Simple fast paced game of skill</p>
       </div>
-      <img class="mx-auto w-full max-w-md [mask-image:radial-gradient(circle_at_center,#000_45%,transparent_72%)] md:max-w-none" src="img/hero.webp" width="1000" height="1000" alt="Top-down arena: a blue and a red player shoot at each other">
+      <div class="flex shrink-0 flex-col gap-3">
+        <a class="btn-primary" id="download-button" data-download href="install.html#downloads"><i data-lucide="download"></i><span data-label>Play now</span></a>
+        <a class="btn-secondary" data-download hidden href="install.html#downloads"><i data-lucide="download"></i><span data-label>Play now</span></a>
+      </div>
     </div>
+  </section>
+
+  <section class="site-container pt-6 md:pt-8" aria-label="Scrap Deck gameplay preview">
+    <div class="arena" data-arena>
+      <img class="arena-floor" src="img/art/gameplay-scrap-deck.webp" width="1920" height="1080" alt="Red and blue robot balls fight at a flag base on Scrap Deck.">
+    </div>
+    <p class="arena-caption"><span>Scrap Deck</span> <span>Gameplay capture · Map C wall-spray preview</span></p>
   </section>
 
   <!-- Hook for the "Server status feed" item: master status and players online from status.json, every 15 minutes. -->
   <section id="server-status" hidden></section>
 
   <section class="site-container py-16 md:py-24" id="features">
-    <h2 class="max-w-3xl text-3xl font-bold tracking-tight md:text-4xl">Deceptively simple, fast paced</h2>
-    <div class="mt-10 grid gap-5 md:grid-cols-3">
-      <div class="card">
-        <i class="text-brand-red" data-lucide="swords"></i>
-        <h3 class="mt-4 text-lg font-bold">Various game modes</h3>
-        <p class="mt-2 text-muted">Capture the flag, team deathmatch, free for all and champion.</p>
+    <h2 class="heading">Deceptively simple, fast paced</h2>
+    <div class="mt-8 grid divide-y divide-line border-y border-line md:grid-cols-3 md:divide-x md:divide-y-0">
+      <div class="py-5 md:pr-7">
+        <h3 class="subheading">Various game modes</h3>
+        <p class="mt-1 text-muted">Capture the flag, team deathmatch, free for all.</p>
       </div>
-      <div class="card">
-        <i class="text-link" data-lucide="monitor"></i>
-        <h3 class="mt-4 text-lg font-bold">Windows, macOS and Linux</h3>
-        <p class="mt-2 text-muted">One game, three systems, and everyone plays on the same servers.</p>
+      <div class="py-5 md:px-7">
+        <h3 class="subheading">Absolutely free</h3>
+        <p class="mt-1 text-muted">No in-app purchases, ads, analytics or tracking. The code is open source.</p>
       </div>
-      <div class="card">
-        <i class="text-link" data-lucide="shield-check"></i>
-        <h3 class="mt-4 text-lg font-bold">Absolutely free</h3>
-        <p class="mt-2 text-muted">No in-app purchases, ads, analytics or tracking. The code is open source.</p>
+      <div class="py-5 md:pl-7">
+        <h3 class="subheading">Windows, macOS and Linux</h3>
+        <p class="mt-1 text-muted">One game, everyone plays on the same servers.</p>
       </div>
     </div>
   </section>
 
-  <section class="border-y border-line bg-panel/40" id="start">
-    <div class="site-container py-16 md:py-24">
-      <h2 class="text-3xl font-bold tracking-tight md:text-4xl">Playing in three steps</h2>
-      <ol class="mt-10 grid gap-8 md:grid-cols-3">
-        <li class="flex gap-4">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-blue font-bold text-white" aria-hidden="true">1</span>
-          <div><h3 class="text-lg font-bold">Download</h3><p class="mt-1 text-muted">The button above picks the installer for your system.</p></div>
-        </li>
-        <li class="flex gap-4">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-blue font-bold text-white" aria-hidden="true">2</span>
-          <div><h3 class="text-lg font-bold">Install</h3><p class="mt-1 text-muted">Follow the <a class="link" href="install.html#install-guide">install guide</a> for Windows, macOS or Linux.</p></div>
-        </li>
-        <li class="flex gap-4">
-          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-blue font-bold text-white" aria-hidden="true">3</span>
-          <div><h3 class="text-lg font-bold">Play</h3><p class="mt-1 text-muted">Choose server and <a class="link" href="docs/game-manual.html">start playing</a>.</p></div>
-        </li>
-      </ol>
+  <section class="relative overflow-hidden border-y border-line" id="start">
+    <img class="absolute inset-0 h-full w-full object-cover object-center" src="img/art/gameplay-wasteland.webp" width="1920" height="1080" loading="lazy" alt="">
+    <div class="site-container relative pb-10 pt-16 md:pb-16 md:pt-56">
+      <div class="plate px-7 py-8 md:px-10">
+        <h2 class="heading">Playing in three steps</h2>
+        <ol class="mt-7 grid gap-7 md:grid-cols-3 md:gap-10">
+          <li class="flex gap-4">
+            <span class="font-display text-6xl font-bold leading-[0.8] text-amber" aria-hidden="true">1</span>
+            <div><h3 class="subheading">Download</h3><p class="mt-1 text-muted">The button above picks the installer for your system.</p></div>
+          </li>
+          <li class="flex gap-4">
+            <span class="font-display text-6xl font-bold leading-[0.8] text-amber" aria-hidden="true">2</span>
+            <div><h3 class="subheading">Install</h3><p class="mt-1 text-muted">Follow the <a class="link" href="install.html#install-guide">install guide</a> for Windows, macOS or Linux.</p></div>
+          </li>
+          <li class="flex gap-4">
+            <span class="font-display text-6xl font-bold leading-[0.8] text-amber" aria-hidden="true">3</span>
+            <div><h3 class="subheading">Play</h3><p class="mt-1 text-muted">Choose server and <a class="link" href="docs/game-manual.html">start playing</a>.</p></div>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 
-  <section class="site-container py-16 md:py-24" id="community">
-    <div class="card flex flex-col gap-8 p-8 md:p-12 lg:flex-row lg:items-center lg:justify-between">
-      <div class="max-w-xl">
-        <h2 class="text-3xl font-bold tracking-tight">Find players and follow releases</h2>
-        <p class="mt-3 text-lg text-muted">Talk to other players, report bugs and get news about new versions on Discord.</p>
+  <section class="overflow-hidden bg-oil py-16 md:py-24" id="community">
+    <div class="site-container flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+      <div class="max-w-2xl">
+        <h2 class="heading">Find players in your region</h2>
+        <p class="mt-4 text-lg text-muted">Talk to other players, report bugs and get news about new versions on Discord.</p>
       </div>
-      <div class="flex flex-col gap-3 sm:flex-row">
-        <a class="btn-primary" data-discord href="#" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Join Discord</a>
-      </div>
+      <a class="btn-primary shrink-0" data-discord href="#" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Join Discord</a>
     </div>
   </section>
 </main>

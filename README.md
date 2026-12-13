@@ -16,18 +16,19 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | path | purpose |
 |---|---|
 | `website/index.html` | Landing page: hero with the OS-detected download button, features, start steps, community links, status hook, VideoGame JSON-LD (ADR 0029, 0035) |
-| `website/install.html` | Install guide: download button with version and size, original data steps, requirements, downloads list, per-OS steps (ADR 0035) |
+| `website/install.html` | Install guide: release file list, requirements and per-OS steps (ADR 0035) |
 | `website/about.html` | What the game is; credits to BaboViolent 2 |
 | `website/privacy.html` | Privacy policy (GDPR): data processed by the game, servers and website, legal basis, hosting, retention, rights (RoboViolence2 ADR 0034) |
 | `website/submit-map.html` | Map submission form: Discord sign-in, `.bvm` upload, third-party asset disclosures, agreement acceptance, receipt (ADR 0003) |
 | `website/submit-map.js` | Drives the form against the submission service at submit.roboviolence.com; loads Turnstile only after sign-in |
-| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
+| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, landing page arena, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
 | `website/theme.js` | Tailwind Play CDN theme for every page: palette, layout steps, page chrome and shared component classes (ADR 0035) |
 | `website/*.md` | Markdown copies of each page for AI agents, from `tools/website-markdown.mjs` |
 | `website/robots.txt` | Crawl rules: AI search and training crawlers named and allowed, Content Signals in every group, sitemap address (ADR 0035) |
 | `website/sitemap.xml` | Every page's canonical address (the tests check it) |
 | `website/llms.txt` | Summary and Markdown page links for AI agents (llmstxt.org) |
-| `website/img/` | `hero.webp` placeholder hero, `og.png` link preview (1200x630), `rv2-icon.png` app icon v2 (menu logo, Apple touch icon, linked from elsewhere: keep the URL), `favicon.svg` |
+| `website/img/` | `art/` contains Map C gameplay preview captures under its own licence (ADR 0005). Also holds the macOS Open Anyway screenshot, `og.png` link preview, `rv2-icon.png` app and menu icon, and `favicon.svg`. |
+| `website/fonts/` | Teko SemiBold and Bold plus Barlow Semi Condensed Medium and SemiBold, self-hosted under their OFL licences (ADR 0005, 0006) |
 | `worker/` | The map submission service, a Cloudflare Worker with R2 and D1 (ADR 0003): `src/` code, `migrations/` D1 schema, `test/` tests, `scripts/` one-time setup and agreement publishing |
 | `docs/ops/map-submissions.md` | Setting up, reviewing and operating map submissions |
 | `.github/workflows/worker.yml` | Tests the Worker on PRs; applies migrations and deploys it from `main` (ADR 0003) |
@@ -39,7 +40,10 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `.github/workflows/pages.yml` | Tests on PRs, pushes and daily; deploys `website/` plus the docs built from rv2-docs to GitHub Pages from `main`, also on "Run workflow" and `repository_dispatch` `docs` (ADR 0029, 0001, 0004) |
 | `docs/decisions/` | Website ADRs ([index](docs/decisions/README.md)) |
 | `AGENTS.md` | Rules for coding agents |
-| `LICENSE.txt` | GPL-3.0, as the game |
+| `PRODUCT.md` | Product context for design work: users, purpose, constraints, evidence on hand |
+| `DESIGN.md` | Visual system from the owner's style guide (rv2-docs vault) |
+| `.impeccable/design.json` | Machine-readable palette, typography and approved homepage media tokens |
+| `LICENSE.txt` | GPL-3.0, as the game; `website/img/art/` and `website/fonts/` have their own licences |
 
 ## Hosting
 

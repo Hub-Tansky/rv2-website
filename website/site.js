@@ -48,7 +48,7 @@ function formatSize(bytes) {
 export const DOWNLOADS = 'install.html#downloads';
 
 // What one download button offers for a file of PLATFORMS: the file of the newest release, or the releases page.
-// The note (version, file, size) is shown on the install guide only.
+// The note describes the release and the file offered for the platform.
 export function downloadOffer(release, file) {
   const platform = PLATFORMS[file];
   const asset = pickAsset(release, file);
@@ -66,21 +66,18 @@ export function downloadOffers(release, os) {
 }
 
 // The page has one [data-download] link per possible button; links without an offer stay hidden.
-function setUpDownload(release) {
+function setUpDownload(links, release) {
   const offers = downloadOffers(release, detectOS(navigator.userAgent, navigator.userAgentData?.platform));
-  document.querySelectorAll('[data-download]').forEach((button, i) => {
+  links.forEach((button, i) => {
     const offer = offers[i];
     button.hidden = !offer;
     if (!offer) return;
     button.querySelector('[data-label]').textContent = offer.label;
     button.href = offer.href;
   });
-  const note = document.getElementById('download-note');
-  if (note) note.textContent = [...new Set(offers.map((o) => o.note))].join('. ');
 }
 
-function fillDownloadList(release) {
-  const list = document.getElementById('download-list');
+function fillDownloadList(list, release) {
   if (!list || !release) return;
   list.replaceChildren(
     ...release.assets.map((a) => {
@@ -93,7 +90,10 @@ function fillDownloadList(release) {
     }),
   );
   const tag = document.getElementById('release-tag');
-  if (tag) tag.textContent = `${release.tag_name}${release.prerelease ? ' (alpha)' : ''}`;
+  if (tag) {
+    tag.textContent = `${release.tag_name}${release.prerelease ? ' (alpha)' : ''}`;
+    tag.hidden = false;
+  }
 }
 
 function setUpDiscord() {
@@ -120,6 +120,18 @@ function setUpMenu() {
   button.addEventListener('click', () => show(!menu.hasAttribute('data-open')));
   menu.addEventListener('click', (event) => event.target.closest('a') && show(false));
   document.addEventListener('keydown', (event) => event.key === 'Escape' && show(false));
+}
+
+// The landing page's arena shifts a little against the pointer, like a camera following the aim.
+function setUpArena() {
+  const arena = document.querySelector('[data-arena]');
+  if (!arena || !matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) return;
+  arena.addEventListener('pointermove', (event) => {
+    const box = arena.getBoundingClientRect();
+    const shift = (at, size) => `${((0.5 - at / size) * Math.min(size * 0.04, 36)).toFixed(1)}px`;
+    arena.style.setProperty('--pan-x', shift(event.clientX - box.left, box.width));
+    arena.style.setProperty('--pan-y', shift(event.clientY - box.top, box.height));
+  });
 }
 
 // Links to the old install section of the landing page (roboviolence.com/#install) go to the install guide.
@@ -150,11 +162,12 @@ async function main() {
   }
   globalThis.lucide?.createIcons();
   setUpMenu();
+  setUpArena();
   setUpDiscord();
   setUpMail();
-  // Only the landing page and the install guide ask the API: 60 requests per hour per visitor IP.
-  const button = document.getElementById('download-button');
-  if (!button) return;
+  const downloadLinks = document.querySelectorAll('[data-download]');
+  const downloadList = document.getElementById('download-list');
+  if (!downloadLinks.length && !downloadList) return;
   let release = null;
   try {
     const response = await fetch(RELEASES_API, { headers: { Accept: 'application/vnd.github+json' } });
@@ -162,8 +175,8 @@ async function main() {
   } catch {
     // Offline or rate-limited: the links keep pointing at the releases page.
   }
-  setUpDownload(release);
-  fillDownloadList(release);
+  if (downloadLinks.length) setUpDownload(downloadLinks, release);
+  fillDownloadList(downloadList, release);
 }
 
 if (typeof document !== 'undefined') main();

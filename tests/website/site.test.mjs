@@ -60,10 +60,11 @@ test('Linux gets two buttons: the .deb first, then the tar.gz', () => {
   assert.equal(downloadOffers(null, 'linux')[1].href, RELEASES_PAGE);
 });
 
-test('the pages with the download button have a link for every button an OS gets', () => {
+test('only the homepage has OS-specific download buttons, with a link for every offer', () => {
   const most = Math.max(...Object.values(BUTTONS).map((files) => files.length));
-  for (const page of ['index.html', 'install.html']) {
-    assert.equal(read(`website/${page}`).match(/<a [^>]*data-download[^>]*>/g)?.length, most, page);
+  for (const page of pages) {
+    const buttons = read(`website/${page}`).match(/<a [^>]*data-download[^>]*>/g) ?? [];
+    assert.equal(buttons.length, page === 'index.html' ? most : 0, page);
   }
 });
 
@@ -108,7 +109,7 @@ test('no page recommends the original BaboViolent 2 data or calls the art placeh
   }
 });
 
-test('pages without the download button never call the API', async () => {
+test('pages without download controls or a download list never call the API', async () => {
   let fetched = 0;
   globalThis.document = { getElementById: () => null, querySelector: () => null, querySelectorAll: () => [] };
   globalThis.location = { hash: '' };
@@ -122,6 +123,31 @@ test('pages without the download button never call the API', async () => {
     delete globalThis.fetch;
   }
   assert.equal(fetched, 0);
+});
+
+test('the install page populates its download list without a Play now button', async () => {
+  let items;
+  const list = { replaceChildren: (...children) => { items = children; } };
+  const tag = { hidden: true };
+  globalThis.document = {
+    getElementById: (id) => ({ 'download-list': list, 'release-tag': tag })[id] ?? null,
+    querySelector: () => null,
+    querySelectorAll: () => [],
+    createElement: () => ({ append() {} }),
+  };
+  globalThis.location = { hash: '' };
+  globalThis.fetch = async () => ({ ok: true, json: async () => [release] });
+  try {
+    await import('../../website/site.js?page=install');
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    assert.equal(items.length, release.assets.length);
+    assert.equal(tag.textContent, 'v0.0.2 (alpha)');
+    assert.equal(tag.hidden, false);
+  } finally {
+    delete globalThis.document;
+    delete globalThis.location;
+    delete globalThis.fetch;
+  }
 });
 
 test('every page has the same menu and footer', () => {
