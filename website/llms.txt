@@ -17,4 +17,4 @@ Every page is also available as Markdown at the same address with `.md` instead 
 - [Source code](https://github.com/Hub-Tansky/RoboViolence2): GPLv3, build guides in docs/build
 - [Releases](https://github.com/Hub-Tansky/RoboViolence2/releases): installers and packages, pre-releases included
 - [Issues](https://github.com/Hub-Tansky/RoboViolence2/issues): bug reports and ideas
-- [Discord](https://discord.gg/gRehxx43z): players, bug reports, release news
+- [Discord](https://discord.gg/qdMpXmJHdh): players, bug reports, release news

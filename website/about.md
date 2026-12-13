@@ -10,6 +10,6 @@ Robo Violence 2 is a fork of **BaboViolent 2**, the best "balls with guns" game 
 
 ## More
 
-- Community channel for feedback: [Discord](https://discord.gg/gRehxx43z)
+- Community channel for feedback: [Discord](https://discord.gg/qdMpXmJHdh)
 - Bugs and ideas: [issues](https://github.com/Hub-Tansky/RoboViolence2/issues).
 - Robo Violence 2 source code: [github.com/Hub-Tansky/RoboViolence2](https://github.com/Hub-Tansky/RoboViolence2)

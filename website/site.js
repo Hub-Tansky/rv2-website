@@ -6,7 +6,7 @@ export const RELEASES_PAGE = `https://github.com/${REPO}/releases`;
 const RELEASES_API = `https://api.github.com/repos/${REPO}/releases?per_page=10`;
 
 // The Discord invite (never expires, no use limit). Empty: the menu entry says "soon".
-export const DISCORD_INVITE = 'https://discord.gg/gRehxx43z';
+export const DISCORD_INVITE = 'https://discord.gg/qdMpXmJHdh';
 
 // The file behind each download button; release asset names come from build.yml (release job).
 export const PLATFORMS = {
