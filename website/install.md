@@ -22,6 +22,8 @@ Ubuntu, Mint, Debian: install `roboviolence2-linux-x64.deb`, then start Robo Vio
 
 Other distributions: unpack `roboviolence2-linux-x64.tar.gz` and start `run-client.sh`.
 
+On first start, the game downloads its art pack (about 50 MB). You can play once the download finishes.
+
 More detail, troubleshooting and building from source: [build guides](https://github.com/Hub-Tansky/RoboViolence2/tree/main/docs/build).
 
 ## Minimal system requirements

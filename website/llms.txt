@@ -1,13 +1,13 @@
 # Robo Violence 2
 
-> Free top-down multiplayer arena shooter for Windows, macOS and Linux, an unofficial revival of BaboViolent 2. Players drive armed balls through small arenas and play deathmatch, team deathmatch and capture the flag over the internet or a local network. Alpha: placeholder art; plays best with the original BaboViolent 2 data. Code under GPLv3.
+> Free top-down multiplayer arena shooter for Windows, macOS and Linux, an unofficial revival of BaboViolent 2. Players drive armed balls through small arenas and play deathmatch, team deathmatch and capture the flag over the internet or a local network. Alpha: own art, sounds and maps, downloaded on first start. Code under GPLv3.
 
 Every page is also available as Markdown at the same address with `.md` instead of `.html` (the landing page is `/index.md`).
 
 ## Pages
 
 - [Home](https://roboviolence.com/index.md): what the game is, download, community links
-- [Install guide](https://roboviolence.com/install.md): requirements, release files and install steps for Windows, macOS and Linux, original game data
+- [Install guide](https://roboviolence.com/install.md): requirements, release files and install steps for Windows, macOS and Linux, first start and art pack download
 - [About](https://roboviolence.com/about.md): project background and credits
 - [Submit a map](https://roboviolence.com/submit-map.md): sending a community map to the project (Discord sign-in, .bvm upload, licence agreement)
 - [Privacy policy](https://roboviolence.com/privacy.md): personal data the game, servers and website process (GDPR)
