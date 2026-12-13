@@ -39,6 +39,7 @@ What we do, in one or two sentences.
 | [0005](0005-game-style-and-art-on-the-website.md) | The website follows the game's style guide and carries its art under a separate licence | Accepted, amended by 0006 |
 | [0006](0006-apply-game-ui-style-site-wide.md) | Apply the current game UI style across the whole website | Accepted |
 | [0007](0007-use-map-c-gameplay-previews-on-homepage.md) | Use labeled Map C gameplay previews on the homepage | Accepted |
+| [0008](0008-localize-from-english-in-the-browser.md) | Localize the site from English in the browser | Accepted |
 | [0029](0029-static-website-on-github-pages.md) | The website is static HTML on GitHub Pages; downloads come from the GitHub releases API | Accepted, amended by 0035, 0001, 0002 |
 | [0035](0035-website-tailwind-install-page-agent-files.md) | The website uses Tailwind from its CDN, has a separate install guide and publishes files for AI agents | Accepted, amended by 0001, 0004 |
 

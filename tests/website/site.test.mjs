@@ -344,3 +344,54 @@ test('build-docs turns vault notes into docs pages with the site chrome (ADR 000
     rmSync(site, { recursive: true });
   }
 });
+
+test('language preference follows browser order, including English, unless explicitly overridden', async () => {
+  const { preferredLanguage } = await import('../../website/language.js');
+  assert.equal(preferredLanguage(null, ['xx', 'PL-pl', 'en']), 'pl');
+  assert.equal(preferredLanguage(null, ['en-US', 'pl-PL']), 'en');
+  assert.equal(preferredLanguage('en', ['pl']), 'en');
+  assert.equal(preferredLanguage('pl', ['en']), 'pl');
+  assert.equal(preferredLanguage('../untrusted', ['pl_PL']), 'pl');
+  assert.equal(preferredLanguage(null, ['xx']), 'en');
+  assert.equal(preferredLanguage(null, []), 'en');
+});
+
+test('each picker language covers current English and preserves placeholders, numbers and label limits', async () => {
+  const { languages, validTranslation } = await import('../../website/language.js');
+  const { extract, check } = await import('../../tools/website-languages.mjs');
+  const entries = extract();
+  for (const source of ['Play now (.tar.gz)', 'Remove this asset', 'Automatic', 'No articles yet.', 'Choose your .bvm map file.']) {
+    assert.ok(entries.has(source), source);
+  }
+  assert.ok(![...entries.keys()].some((s) => /SELECT |INSERT |Contributor account identifier/.test(s)));
+  for (const language of Object.keys(languages)) {
+    if (language === 'en') continue;
+    const catalog = JSON.parse(read('website/languages/' + language + '.json'));
+    assert.deepEqual(check(entries, catalog), []);
+    for (const [source, text] of Object.entries(catalog)) assert.ok(validTranslation(source, text), source);
+  }
+  assert.ok(!validTranslation('See {a1}guide{enda1}', 'See {a1}guide'));
+  assert.ok(!validTranslation('{count} maps', '{count} {count}'));
+  assert.ok(!validTranslation('Play', '<a>Play</a>'));
+  assert.ok(!validTranslation('Play', ''));
+  assert.ok(!validTranslation('Up to 4 MB', 'Do 5 MB'));
+});
+
+test('translations keep original nodes and ignore code, inputs and service records', async () => {
+  const { parseHTML } = await import('linkedom');
+  const { messages } = await import('../../website/language.js');
+  const { document } = parseHTML('<main><p>Open <code>file.exe</code> with <a href="#help">Help</a>.</p><div translate="no">Unchanged</div><input value="Original"></main>');
+  const main = document.querySelector('main');
+  const link = main.querySelector('a');
+  const sources = [];
+  messages(main, (_, source, render) => {
+    sources.push(source);
+    render('Otwórz {code1} za pomocą {a2}pomocy{enda2}.');
+  });
+  assert.deepEqual(sources, ['Open {code1} with {a2}Help{enda2}.']);
+  assert.equal(main.querySelector('a'), link);
+  assert.equal(link.getAttribute('href'), '#help');
+  assert.equal(main.querySelector('p').textContent, 'Otwórz file.exe za pomocą pomocy.');
+  assert.equal(main.querySelector('div').textContent, 'Unchanged');
+  assert.equal(main.querySelector('input').value, 'Original');
+});

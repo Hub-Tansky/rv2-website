@@ -31,6 +31,8 @@
   const button = {
     ...display,
     ...bevel,
+    maxWidth: '100%',
+    textAlign: 'center',
     display: 'inline-flex',
     alignItems: 'center',
     justifyContent: 'center',
@@ -78,7 +80,7 @@
           html: { scrollBehavior: 'smooth', colorScheme: 'dark', scrollbarColor: `${c.line} ${c.ink}`, accentColor: c.amber, '@media (prefers-reduced-motion: reduce)': { scrollBehavior: 'auto' } },
           // The component classes set display, which would otherwise show a hidden button
           '[hidden]': { display: 'none !important' },
-          body: { minHeight: '100vh', background: c.ink, color: c.fg, fontFamily: 'Barlow Semi Condensed, system-ui, -apple-system, "Segoe UI", sans-serif', fontSize: '17px', lineHeight: '1.625', WebkitFontSmoothing: 'antialiased', MozOsxFontSmoothing: 'grayscale' },
+          body: { overflowWrap: 'anywhere', minHeight: '100vh', background: c.ink, color: c.fg, fontFamily: 'Barlow Semi Condensed, system-ui, -apple-system, "Segoe UI", sans-serif', fontSize: '17px', lineHeight: '1.625', WebkitFontSmoothing: 'antialiased', MozOsxFontSmoothing: 'grayscale' },
           '[id]': { scrollMarginTop: '5rem' },
           code: { overflowWrap: 'anywhere', background: c.panel, border: `1px solid ${c.line}`, borderRadius: '4px', padding: '0 4px', fontSize: '0.9em' },
           pre: { background: c.panel, border: `1px solid ${c.line}`, borderRadius: '10px', padding: '14px 18px', overflowX: 'auto', fontSize: '0.95rem' },
@@ -157,8 +159,14 @@
             top: 'calc(100% + 0.5rem)',
             background: c.panel,
             border: `1px solid ${c.line}`,
-            padding: '0.5rem 0.875rem',
-            minWidth: '7rem',
+            padding: '0.25rem',
+            borderRadius: '0.5rem',
+            minWidth: '10rem',
+            maxHeight: '65vh',
+            overflowY: 'auto',
+            '& button': { display: 'block', width: '100%', textAlign: 'start', padding: '0.5rem 0.875rem', minHeight: '44px' },
+            '& button:hover': { background: c.ink },
+            '& button[aria-pressed="true"]': { color: c.amber, fontWeight: '600' },
           },
           // The Download entry is a plain link on the landing page (its hero has the big button) and a button on every
           // other page, so the call to action stays visible wherever a visitor lands.
@@ -242,7 +250,6 @@
           '.prose-rv table': { width: '100%', borderCollapse: 'collapse', margin: '0 0 1.5rem', fontSize: '0.975rem' },
           '.prose-rv th': { textAlign: 'left', fontWeight: '600', color: c.muted, borderBottom: `1px solid ${c.line}`, padding: '0.5rem 0.75rem 0.5rem 0' },
           '.prose-rv td': { borderBottom: `1px solid ${c.line}`, padding: '0.6rem 0.75rem 0.6rem 0', verticalAlign: 'top' },
-          '.prose-rv td:first-child': { whiteSpace: 'nowrap' },
         });
       },
     ],

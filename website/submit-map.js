@@ -2,6 +2,8 @@
 // Discord, serves the agreement and stores submissions; this module only drives the form.
 // The exports are for tests/website/site.test.mjs; the DOM part runs only in a browser.
 
+import { localize, setMessage, translate } from './language.js';
+
 export const API = 'https://submit.roboviolence.com';
 export const MAX_MAP_BYTES = 256 * 1024;
 export const MAX_EVIDENCE_BYTES = 4 * 1024 * 1024;
@@ -28,9 +30,9 @@ export function evidenceFileProblem(file) {
 export function receiptLines(r) {
   return [
     ['Credited as', r.credit],
-    ['Map file size', `${r.map.size} bytes`],
+    ['Map file size', translate('{size} bytes', { size: r.map.size })],
     ['Agreement SHA-256', r.agreement_sha256],
-    ...(r.missing_evidence ? [['Assets without evidence', `${r.missing_evidence}: these are checked by hand before the map is accepted`]] : []),
+    ...(r.missing_evidence ? [['Assets without evidence', translate('{count}: these are checked by hand before the map is accepted', { count: r.missing_evidence })]] : []),
     ['Record fingerprint (SHA-256)', r.receipt_sha256],
   ];
 }
@@ -52,7 +54,7 @@ const $ = (id) => document.getElementById(id);
 
 function say(text) {
   const status = $('status');
-  status.textContent = text;
+  setMessage(status, text);
   status.hidden = !text;
 }
 
@@ -108,7 +110,7 @@ function setUpForm(form, agreement, user) {
     const span = input instanceof Element ? errorSpan(input) : form.querySelector(`[data-error-for="${name}"]`);
     if (input instanceof Element) input.setAttribute('aria-invalid', message ? 'true' : 'false');
     if (span) {
-      span.textContent = message;
+      setMessage(span, message);
       span.hidden = !message;
     }
   };
@@ -118,17 +120,21 @@ function setUpForm(form, agreement, user) {
     $('form-error').hidden = true;
   };
 
+  const localizeErrors = () => {
+    form.elements.map.setCustomValidity(translate(mapFileProblem(form.elements.map.files[0])));
+    for (const input of form.querySelectorAll('input[type=file][name^="asset_evidence_file_"]')) input.setCustomValidity(translate(evidenceFileProblem(input.files[0])));
+  };
+  document.addEventListener('rv2-language', localizeErrors);
+
   const update = () => {
-    const anonymous = form.elements.credit_anonymous.checked;
-    form.elements.credit_name.disabled = anonymous;
-    form.elements.map.setCustomValidity(mapFileProblem(form.elements.map.files[0]));
-    for (const input of form.querySelectorAll('input[type=file][name^="asset_evidence_file_"]')) input.setCustomValidity(evidenceFileProblem(input.files[0]));
+    form.elements.credit_name.disabled = form.elements.credit_anonymous.checked;
+    localizeErrors();
     const thirdParty = form.elements.third_party.value === 'yes';
     $('assets').hidden = !thirdParty;
     for (const input of assetList.querySelectorAll('input, textarea')) input.disabled = !thirdParty;
     if (thirdParty && assetList.children.length === 0) addAsset();
     button.disabled = !(form.checkValidity() && token);
-    $('submit-hint').textContent = submitHint(form.checkValidity(), Boolean(token));
+    setMessage($('submit-hint'), submitHint(form.checkValidity(), Boolean(token)));
   };
 
   const renumber = () => {
@@ -141,6 +147,7 @@ function setUpForm(form, agreement, user) {
   function addAsset() {
     if (assetList.children.length >= MAX_ASSETS) return;
     const entry = $('asset-template').content.firstElementChild.cloneNode(true);
+    localize(entry);
     entry.querySelector('[data-remove]').addEventListener('click', () => {
       entry.remove();
       renumber();
@@ -215,7 +222,9 @@ function setUpForm(form, agreement, user) {
           return item;
         });
       $('record-list').replaceChildren(...items(body.agreement_record));
-      $('receipt-list').replaceChildren(...items(receiptLines(body)));
+      const renderReceipt = () => $('receipt-list').replaceChildren(...items(receiptLines(body).map(([label, value]) => [translate(label), value])));
+      document.addEventListener('rv2-language', renderReceipt);
+      renderReceipt();
       $('receipt').hidden = false;
       $('receipt').scrollIntoView();
       return;
@@ -229,7 +238,9 @@ function setUpForm(form, agreement, user) {
     if (widget !== null) globalThis.turnstile?.reset(widget);
     for (const [name, message] of Object.entries(body.errors ?? {})) showError(name, message);
     const general = body.errors ? 'Some fields need attention: see the messages above.' : body.message;
-    $('form-error').textContent = general || 'The submission failed. Try again.';
+    const limit = general?.match(/^You can submit up to (\d+) maps a day\. Try again tomorrow\.$/);
+    if (limit) setMessage($('form-error'), 'You can submit up to {count} maps a day. Try again tomorrow.', { count: limit[1] });
+    else setMessage($('form-error'), general || 'The submission failed. Try again.');
     $('form-error').hidden = false;
     form.querySelector('[aria-invalid="true"]')?.focus();
     update();

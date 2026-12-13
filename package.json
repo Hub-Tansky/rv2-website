@@ -3,6 +3,8 @@
   "type": "module",
   "description": "Build tools for roboviolence.com; the pages themselves need no build (ADR 0035, 0004).",
   "devDependencies": {
-    "marked": "18.1.1"
+    "linkedom": "0.18.15",
+    "marked": "18.1.1",
+    "playwright-core": "1.66.0"
   }
 }

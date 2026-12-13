@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 9 December 2026
+Last updated: 13 December 2026
 
 In short: Robo Violence 2 has no accounts, no analytics, no advertising, no telemetry and no crash reporting. To play online, the game servers need your IP address and see the nickname and chat messages you choose. If you submit a map, we keep your Discord user ID and username with the map, as a record of the licence you gave. We keep as little of this as possible, for as short as possible, and never sell it.
 
@@ -43,6 +43,8 @@ Requests to the servers' admin interface (admin.roboviolence.com) are logged wit
 ### This website
 
 This website sets no cookies and uses no analytics or tracking. It is hosted on GitHub Pages; GitHub processes your IP address and request details to deliver the pages. Your browser also loads the page styles from cdn.tailwindcss.com, the icons from cdn.jsdelivr.net, the release list from api.github.com and three badge images from img.shields.io; each of them sees your IP address. Downloads come from GitHub Releases.
+
+We use your browser’s language preferences to choose the site language. If you choose a language yourself, we save its code in this browser’s local storage until you select Automatic or clear the site’s data. Translations are prepared in advance.
 
 ### Map submissions
 

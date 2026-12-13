@@ -1,6 +1,8 @@
 // Robo Violence 2 website: download button, download list, Discord link (ADR 0029), mobile menu, icons (ADR 0035), contact address.
 // The exports are for tests/website/site.test.mjs; the DOM part runs only in a browser.
 
+import { setMessage, setUpLanguage, translate } from './language.js';
+
 const REPO = 'Hub-Tansky/RoboViolence2';
 export const RELEASES_PAGE = `https://github.com/${REPO}/releases`;
 const RELEASES_API = `https://api.github.com/repos/${REPO}/releases?per_page=10`;
@@ -72,7 +74,7 @@ function setUpDownload(links, release) {
     const offer = offers[i];
     button.hidden = !offer;
     if (!offer) return;
-    button.querySelector('[data-label]').textContent = offer.label;
+    setMessage(button.querySelector('[data-label]'), offer.label);
     button.href = offer.href;
   });
 }
@@ -102,7 +104,7 @@ function setUpDiscord() {
       link.href = DISCORD_INVITE;
     } else {
       link.removeAttribute('href');
-      link.title = 'Coming soon';
+      link.title = translate('Coming soon');
       link.classList.add('soon');
     }
   }
@@ -118,6 +120,7 @@ function setUpMenu() {
     button.setAttribute('aria-expanded', String(open));
   };
   button.addEventListener('click', () => show(!menu.hasAttribute('data-open')));
+  document.querySelector('.site-language')?.addEventListener('toggle', () => show(false));
   menu.addEventListener('click', (event) => event.target.closest('a') && show(false));
   document.addEventListener('keydown', (event) => event.key === 'Escape' && show(false));
 }
@@ -160,6 +163,7 @@ async function main() {
     location.replace(moved);
     return;
   }
+  setUpLanguage();
   globalThis.lucide?.createIcons();
   setUpMenu();
   setUpArena();
