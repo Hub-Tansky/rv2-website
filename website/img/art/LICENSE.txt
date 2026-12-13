@@ -1,0 +1,18 @@
+Robo Violence 2 website art
+
+Copyright (c) 2026 Piotr Pełzowski. All rights reserved.
+
+The images in this folder are not part of the website's program code and are not
+licensed under the GNU General Public License. The licence in the repository's root
+(LICENSE.txt) does not apply to them.
+
+Gameplay preview captures
+-------------------------
+
+`gameplay-scrap-deck.webp` and `gameplay-wasteland.webp` are website-sized WebP
+conversions of the 1920 × 1080 files `C05-scrap-deck-gameplay-preview-v1.png` and
+`C02-wasteland-gameplay-preview-v1.png`. The PNGs are live Robo Violence 2 game
+captures with two proposed Map C wall sprays composited onto each map for review.
+They are not clean release screenshots and the sprays are not represented as
+released in-game art. The source files and capture notes are in the Map C wall-spray
+review materials in the RoboViolence2 project.

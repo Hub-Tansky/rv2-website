@@ -36,6 +36,9 @@ What we do, in one or two sentences.
 | [0002](0002-two-linux-download-buttons.md) | Linux visitors get two download buttons, .deb and tar.gz | Accepted |
 | [0003](0003-map-submissions-on-a-cloudflare-worker.md) | Map submissions go through a Cloudflare Worker with Discord sign-in, R2 and D1 | Accepted |
 | [0004](0004-docs-pages-built-from-the-vault.md) | Docs pages are built from the Robo2-docs vault at deploy time | Accepted |
+| [0005](0005-game-style-and-art-on-the-website.md) | The website follows the game's style guide and carries its art under a separate licence | Accepted, amended by 0006 |
+| [0006](0006-apply-game-ui-style-site-wide.md) | Apply the current game UI style across the whole website | Accepted |
+| [0007](0007-use-map-c-gameplay-previews-on-homepage.md) | Use labeled Map C gameplay previews on the homepage | Accepted |
 | [0029](0029-static-website-on-github-pages.md) | The website is static HTML on GitHub Pages; downloads come from the GitHub releases API | Accepted, amended by 0035, 0001, 0002 |
 | [0035](0035-website-tailwind-install-page-agent-files.md) | The website uses Tailwind from its CDN, has a separate install guide and publishes files for AI agents | Accepted, amended by 0001, 0004 |
 

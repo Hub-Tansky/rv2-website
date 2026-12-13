@@ -1,4 +1,5 @@
 // Tailwind Play CDN theme shared by every page (ADR 0035). Loaded right after the CDN script, before the page renders.
+// Colours and type follow the game's style guide (ADR 0005): amber acts, red and blue are kept for team things.
 // Colours are the site's palette; layout steps target 360 px phones, 768 px tablets and 1366-1920 px desktops,
 // with content kept in a 1200 px container. The component classes hold the shared page chrome (menu, footer, page
 // frame) and `.prose-rv` styles the plain HTML of the text pages.
@@ -6,30 +7,42 @@
 {
   // Each page's inline <style> repeats ink and fg for the first paint (no white flash): change them there too.
   const c = {
-    ink: '#12141b',
-    panel: '#1b1e28',
-    line: '#2c3040',
-    fg: '#e6e8ef',
-    muted: '#9aa0b4',
-    link: '#7fb0ff',
-    red: '#e5383b',
-    blue: '#2f7df6',
-    blueHover: '#4b90ff',
-    heroTop: '#1a1d29',
+    ink: '#15191b',
+    panel: '#1e2425',
+    line: '#5a574e',
+    fg: '#e1e1e1',
+    muted: '#a3a3a3',
+    oil: '#0b0b0c',
+    amber: '#ffa637',
+    amberHover: '#ffbd69',
   };
-  const rgba = (hex, alpha) => `rgba(${hex.slice(1).match(/../g).map((h) => parseInt(h, 16)).join(', ')}, ${alpha})`;
+  // Resolved against this script, so the pages in docs/ find the files too.
+  const base = document.currentScript.src;
+  const asset = (path) => `url("${new URL(path, base)}")`;
+  const teko = (weight, file) => ({ fontFamily: 'Teko', fontWeight: weight, fontDisplay: 'swap', src: `${asset(`fonts/${file}`)} format("truetype")` });
+  const barlow = (weight, file) => ({ fontFamily: 'Barlow Semi Condensed', fontWeight: weight, fontDisplay: 'swap', src: `${asset(`fonts/${file}`)} format("truetype")` });
+  const display = { fontFamily: 'Teko, system-ui, sans-serif', textTransform: 'uppercase', textWrap: 'balance' };
+  // The game's menu plate: bevelled steel with a rivet in each corner. Browsers without corner-shape round the corners.
+  const bevel = { borderRadius: '10px', cornerShape: 'bevel' };
+  const rivet = (x, y) => `radial-gradient(circle at ${x} ${y}, #797672 0 1px, ${c.oil} 1.5px 2.5px, transparent 3px)`;
+  const rivets = [rivet('12px', '12px'), rivet('calc(100% - 12px)', '12px'), rivet('12px', 'calc(100% - 12px)'), rivet('calc(100% - 12px)', 'calc(100% - 12px)')].join(', ');
+  const plate = { ...bevel, background: `${rivets}, ${c.panel}`, border: `1px solid ${c.line}`, boxShadow: `0 10px 24px -8px ${c.oil}` };
 
   const button = {
+    ...display,
+    ...bevel,
     display: 'inline-flex',
     alignItems: 'center',
     justifyContent: 'center',
     gap: '0.6rem',
-    fontWeight: '700',
-    borderRadius: '12px',
-    padding: '0.9rem 1.6rem',
-    transition: 'background-color 150ms, border-color 150ms, transform 150ms, box-shadow 150ms',
+    fontWeight: '600',
+    fontSize: '1.6rem',
+    lineHeight: '1',
+    padding: '0.85rem 1.6rem 0.75rem',
+    transition: 'background-color 150ms, border-color 150ms, transform 150ms',
+    '&:active': { transform: 'translateY(1px)' },
   };
-  const link = { color: c.link, textDecoration: 'underline', textUnderlineOffset: '3px', '&:hover': { color: c.fg } };
+  const link = { color: c.fg, textDecoration: 'underline', textDecorationColor: c.amber, textDecorationThickness: '2px', textUnderlineOffset: '3px', '&:hover': { color: c.amber } };
 
   tailwind.config = {
     theme: {
@@ -41,20 +54,11 @@
           line: c.line,
           fg: c.fg,
           muted: c.muted,
-          link: c.link,
-          brand: { red: c.red, blue: c.blue },
+          oil: c.oil,
+          amber: c.amber,
+          link: c.amber,
         },
-        fontFamily: { sans: ['system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'] },
-        backgroundImage: {
-          hero:
-            `radial-gradient(ellipse 60% 70% at 75% 45%, ${rgba(c.red, 0.18)}, transparent 70%),` +
-            `radial-gradient(ellipse 60% 70% at 55% 70%, ${rgba(c.blue, 0.2)}, transparent 70%),` +
-            `linear-gradient(180deg, ${c.heroTop} 0%, ${c.ink} 100%)`,
-          grid:
-            'linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),' +
-            'linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px)',
-        },
-        backgroundSize: { cell: '48px 48px' },
+        fontFamily: { display: ['Teko', 'system-ui', 'sans-serif'], sans: ['Barlow Semi Condensed', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'] },
       },
     },
     plugins: [
@@ -63,16 +67,23 @@
         // The menu folds into the toggled panel below 1024 px: tablets get the panel too.
         const lg = `@media (min-width: ${theme('screens.lg')})`;
 
+        addBase({ '@font-face': [
+          teko(600, 'Teko-SemiBold.ttf'),
+          teko(700, 'Teko-Bold.ttf'),
+          barlow(500, 'BarlowSemiCondensed-Medium.ttf'),
+          barlow(600, 'BarlowSemiCondensed-SemiBold.ttf'),
+        ] });
         addBase({
-          html: { scrollBehavior: 'smooth', colorScheme: 'dark' },
+          '::selection': { background: c.amber, color: c.oil },
+          html: { scrollBehavior: 'smooth', colorScheme: 'dark', scrollbarColor: `${c.line} ${c.ink}`, accentColor: c.amber, '@media (prefers-reduced-motion: reduce)': { scrollBehavior: 'auto' } },
           // The component classes set display, which would otherwise show a hidden button
           '[hidden]': { display: 'none !important' },
-          body: { minHeight: '100vh', background: c.ink, color: c.fg, fontSize: '17px', lineHeight: '1.625', WebkitFontSmoothing: 'antialiased', MozOsxFontSmoothing: 'grayscale' },
+          body: { minHeight: '100vh', background: c.ink, color: c.fg, fontFamily: 'Barlow Semi Condensed, system-ui, -apple-system, "Segoe UI", sans-serif', fontSize: '17px', lineHeight: '1.625', WebkitFontSmoothing: 'antialiased', MozOsxFontSmoothing: 'grayscale' },
           '[id]': { scrollMarginTop: '5rem' },
           code: { overflowWrap: 'anywhere', background: c.panel, border: `1px solid ${c.line}`, borderRadius: '4px', padding: '0 4px', fontSize: '0.9em' },
           pre: { background: c.panel, border: `1px solid ${c.line}`, borderRadius: '10px', padding: '14px 18px', overflowX: 'auto', fontSize: '0.95rem' },
           'pre code': { overflowWrap: 'normal', background: 'none', border: '0', padding: '0' },
-          'a:focus-visible, button:focus-visible': { outline: `2px solid ${c.link}`, outlineOffset: '3px', borderRadius: '6px' },
+          'a:focus-visible, button:focus-visible, summary:focus-visible': { outline: `2px solid ${c.amber}`, outlineOffset: '3px' },
         });
         addComponents({
           // The 1200 px content column with its side gutter, for the chrome and every page section
@@ -85,9 +96,9 @@
             [md]: { paddingLeft: '1.5rem', paddingRight: '1.5rem' },
           },
           // Page chrome: the sticky menu bar (a toggled panel below 1024 px) and the footer
-          '.site-header': { position: 'sticky', top: '0', zIndex: '20', borderBottom: `1px solid ${c.line}`, background: rgba(c.ink, 0.85), backdropFilter: 'blur(8px)' },
-          '.site-nav': { position: 'relative', display: 'flex', alignItems: 'center', gap: '2rem', paddingTop: '0.75rem', paddingBottom: '0.75rem' },
-          '.site-brand': { marginRight: 'auto', display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '1.125rem', fontWeight: '700', letterSpacing: '-0.01em', color: c.fg },
+          '.site-header': { position: 'sticky', top: '0', zIndex: '20', borderBottom: `1px solid ${c.line}`, background: c.ink },
+          '.site-nav': { position: 'relative', display: 'flex', alignItems: 'center', gap: '0.75rem', paddingTop: '0.75rem', paddingBottom: '0.75rem', [lg]: { gap: '2rem' } },
+          '.site-brand': { marginRight: 'auto', display: 'flex', alignItems: 'center', gap: '0.75rem', ...display, fontSize: '1.6rem', lineHeight: '1', fontWeight: '700', color: c.fg },
           '.site-brand img': { width: '2rem', height: '2rem', borderRadius: '0.5rem' },
           '.menu-button': {
             display: 'inline-flex',
@@ -98,7 +109,7 @@
             borderRadius: '0.5rem',
             border: `1px solid ${c.line}`,
             color: c.fg,
-            '&:hover': { borderColor: c.link },
+            '&:hover': { borderColor: c.amber },
             [lg]: { display: 'none' },
           },
           '.menu': {
@@ -117,26 +128,49 @@
           },
           '.nav-link': {
             color: c.muted,
-            fontWeight: '500',
+            ...display,
+            fontSize: '1.35rem',
+            lineHeight: '1',
+            fontWeight: '600',
             padding: '0.75rem 0',
             transition: 'color 150ms',
-            '&:hover, &[aria-current]': { color: c.fg },
+            '&:hover, &[aria-current]': { color: c.fg, textDecoration: 'underline', textDecorationColor: c.amber, textDecorationThickness: '2px', textUnderlineOffset: '0.4rem' },
             [lg]: { padding: '0' },
+          },
+          '.site-language': {
+            position: 'relative',
+            flexShrink: '0',
+            color: c.fg,
+            '& summary': {
+              cursor: 'pointer',
+              border: `1px solid ${c.line}`,
+              borderRadius: '0.5rem',
+              padding: '0.5rem 0.7rem',
+              fontSize: '0.95rem',
+              fontWeight: '600',
+            },
+            '& summary:hover, &[open] summary': { borderColor: c.amber },
+          },
+          '.site-language-option': {
+            position: 'absolute',
+            insetInlineEnd: '0',
+            top: 'calc(100% + 0.5rem)',
+            background: c.panel,
+            border: `1px solid ${c.line}`,
+            padding: '0.5rem 0.875rem',
+            minWidth: '7rem',
           },
           // The Download entry is a plain link on the landing page (its hero has the big button) and a button on every
           // other page, so the call to action stays visible wherever a visitor lands.
           'body:has(main.page) .nav-cta': {
+            ...bevel,
             alignSelf: 'flex-start',
             marginTop: '0.5rem',
-            borderRadius: '0.5rem',
-            background: c.blue,
-            color: '#fff',
-            fontWeight: '700',
-            padding: '0.5rem 1rem',
-            boxShadow: `0 0 18px ${rgba(c.blue, 0.4)}`,
-            transition: 'background 150ms, box-shadow 150ms',
-            '&:hover, &[aria-current]': { background: c.blueHover, color: '#fff', boxShadow: `0 0 24px ${rgba(c.blue, 0.55)}` },
-            [lg]: { marginTop: '0', marginBlock: '-0.375rem', padding: '0.375rem 0.875rem' },
+            background: c.amber,
+            color: c.oil,
+            padding: '0.45rem 1rem 0.35rem',
+            '&:hover, &[aria-current]': { background: c.amberHover, color: c.oil },
+            [lg]: { marginTop: '0', marginBlock: '-0.375rem', padding: '0.45rem 0.9rem 0.35rem' },
           },
           '.site-footer': { borderTop: `1px solid ${c.line}` },
           '.site-footer-inner': {
@@ -149,43 +183,34 @@
             color: c.muted,
             [md]: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
           },
-          '.footer-link': { ...link, color: c.muted },
-          // Text pages: the grid pattern fading out under the menu, and the content container
+          '.footer-link': { color: c.muted, '&:hover': { color: c.fg } },
+          // Text pages: the content container
           '.page': { position: 'relative' },
-          '.page::before': {
-            content: '""',
-            position: 'absolute',
-            inset: '0 0 auto 0',
-            height: '20rem',
-            backgroundImage: theme('backgroundImage.grid'),
-            backgroundSize: theme('backgroundSize.cell'),
-            maskImage: 'linear-gradient(180deg, #000, transparent)',
-            pointerEvents: 'none',
-          },
           '.page-body': { position: 'relative', paddingTop: '3rem', paddingBottom: '3rem', [md]: { paddingTop: '5rem', paddingBottom: '5rem' } },
           '.link': link,
-          '.btn-primary': {
-            ...button,
-            background: c.blue,
-            color: '#fff',
-            fontSize: '1.1rem',
-            boxShadow: `0 0 28px ${rgba(c.blue, 0.45)}`,
-            '&:hover': { background: c.blueHover, transform: 'translateY(-1px)', boxShadow: `0 0 36px ${rgba(c.blue, 0.6)}` },
+          '.btn-primary': { ...button, background: c.amber, color: c.oil, '&:hover': { background: c.amberHover } },
+          '.btn-secondary': { ...button, border: `1px solid ${c.line}`, background: c.ink, color: c.fg, '&:hover': { borderColor: c.amber } },
+          '.plate': plate,
+          '.card': { ...plate, padding: '1.75rem' },
+          '.notice': { ...plate, padding: '1.1rem 1.75rem' },
+          // Landing page: a real gameplay strip follows the compact game title and download offer.
+          '.title': { ...display, fontSize: 'clamp(2.75rem, 11vw, 4.25rem)', fontWeight: '700', lineHeight: '0.86', color: c.fg },
+          '.heading': { ...display, fontWeight: '700', fontSize: 'clamp(2.5rem, 5vw, 3.75rem)', lineHeight: '0.95' },
+          '.subheading': { ...display, fontWeight: '600', fontSize: '1.9rem', lineHeight: '1' },
+          '.arena': {
+            position: 'relative',
+            display: 'block',
+            overflow: 'hidden',
+            aspectRatio: '16 / 9',
+            maxHeight: '42rem',
           },
-          '.btn-secondary': {
-            ...button,
-            border: `1px solid ${c.line}`,
-            background: rgba(c.panel, 0.7),
-            color: c.fg,
-            '&:hover': { borderColor: c.link, transform: 'translateY(-1px)' },
-          },
-          '.card': { background: c.panel, border: `1px solid ${c.line}`, borderRadius: '16px', padding: '1.5rem', boxShadow: '0 18px 40px -20px rgba(0, 0, 0, 0.7)' },
-          '.notice': { borderLeft: `4px solid ${c.red}`, background: c.panel, padding: '14px 18px', borderRadius: '0 10px 10px 0' },
+          '.arena-floor': { position: 'absolute', inset: '-2%', width: '104%', maxWidth: 'none', height: '104%', objectFit: 'cover', objectPosition: 'center', transform: 'translate(var(--pan-x, 0), var(--pan-y, 0))', transition: 'transform 600ms cubic-bezier(0.16, 1, 0.3, 1)' },
+          '.arena-caption': { display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.25rem 1rem', borderTop: `1px solid ${c.line}`, background: c.oil, padding: '0.5rem 0.75rem', color: c.fg, fontSize: '0.875rem', lineHeight: '1.25' },
           // Forms (submit-map.html): labelled fields, hints and the error line under a field
           '.field': { display: 'block', margin: '0 0 1.25rem' },
           '.field-label': { display: 'block', fontWeight: '600', marginBottom: '0.35rem' },
           '.field-hint': { display: 'block', color: c.muted, fontSize: '0.9rem', marginTop: '0.3rem' },
-          '.field-error': { display: 'block', color: '#ff8a8c', fontSize: '0.9rem', marginTop: '0.3rem' },
+          '.field-error': { display: 'block', color: c.amber, fontSize: '0.9rem', marginTop: '0.3rem' },
           '.input': {
             width: '100%',
             background: c.panel,
@@ -193,18 +218,21 @@
             border: `1px solid ${c.line}`,
             borderRadius: '10px',
             padding: '0.6rem 0.8rem',
-            '&:focus': { outline: `2px solid ${c.link}`, outlineOffset: '1px' },
+            '&:focus': { outline: `2px solid ${c.amber}`, outlineOffset: '1px' },
             '&[readonly]': { color: c.muted },
-            '&[aria-invalid="true"]': { borderColor: c.red },
+            '&[aria-invalid="true"]': { borderColor: c.amber, borderWidth: '2px' },
           },
           '.choice': { display: 'flex', alignItems: 'flex-start', gap: '0.6rem', margin: '0 0 0.5rem' },
-          '.choice input': { marginTop: '0.4rem', accentColor: c.blue },
+          '.choice input': { marginTop: '0.4rem', accentColor: c.amber },
           '.agreement-text': { marginBottom: '1rem', whiteSpace: 'pre-wrap', maxHeight: '24rem', overflowY: 'auto', background: c.panel, border: `1px solid ${c.line}`, borderRadius: '10px', padding: '14px 18px', fontSize: '0.95rem' },
-          '.btn-primary:disabled, .btn-secondary:disabled': { opacity: '0.5', cursor: 'not-allowed', transform: 'none', boxShadow: 'none' },
+          '.btn-primary:disabled, .btn-secondary:disabled': { opacity: '0.5', cursor: 'not-allowed', transform: 'none' },
           '.prose-rv': { lineHeight: '1.7' },
-          '.prose-rv h1': { fontSize: 'clamp(2rem, 5vw, 3rem)', lineHeight: '1.1', fontWeight: '800', letterSpacing: '-0.02em', margin: '0 0 1.25rem' },
-          '.prose-rv h2': { fontSize: '1.6rem', lineHeight: '1.25', fontWeight: '700', letterSpacing: '-0.01em', margin: '2.75rem 0 0.75rem' },
-          '.prose-rv h3': { fontSize: '1.2rem', fontWeight: '700', margin: '1.75rem 0 0.5rem' },
+          '.prose-rv h1': { ...display, fontSize: 'clamp(2.75rem, 6vw, 4rem)', lineHeight: '0.95', fontWeight: '700', margin: '0 0 1.25rem' },
+          '.prose-rv h2': { ...display, fontSize: '2.2rem', lineHeight: '1', fontWeight: '600', margin: '2.75rem 0 0.75rem' },
+          '.prose-rv h3': { ...display, fontSize: '1.6rem', lineHeight: '1.1', fontWeight: '600', margin: '1.75rem 0 0.5rem' },
+          '.prose-rv > p, .prose-rv > ul, .prose-rv > ol': { maxWidth: '72ch' },
+          '.prose-rv.prose-wide > p, .prose-rv.prose-wide > ul, .prose-rv.prose-wide > ol': { maxWidth: 'none' },
+          '.macos-open-anyway': { height: 'auto', border: `1px solid ${c.line}`, borderRadius: '4px' },
           '.prose-rv p, .prose-rv ul, .prose-rv ol, .prose-rv pre': { margin: '0 0 1rem' },
           '.prose-rv ul': { listStyle: 'disc', paddingLeft: '1.4rem' },
           '.prose-rv ol': { listStyle: 'decimal', paddingLeft: '1.4rem' },

@@ -1,11 +1,5 @@
 # Install Robo Violence 2
 
-**Alpha:** in-progress experimental version with placeholder art. For now we recommend using the original [BaboViolent 2](https://github.com/Daivuk/BaboViolent2) data (choose **Download and play** on first start).
-
-[Play now](#downloads)
-
-## Downloads
-
 - [All files on the GitHub releases page](https://github.com/Hub-Tansky/RoboViolence2/releases)
 
 ## Install guide
@@ -20,7 +14,7 @@ Until we ship the first release signed with a certificate, the installer is unsi
 
 Open `roboviolence2-macos-arm64.dmg` and drag **Robo Violence 2** to Applications.
 
-The app is unsigned, so Gatekeeper blocks the first start. Open **System Settings → Privacy & Security** and click **Open Anyway**.
+The app is unsigned, so macOS blocks the first start. Open **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ### Linux
 
