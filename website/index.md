@@ -31,4 +31,4 @@ One game, everyone plays on the same servers.
 
 Talk to other players, report bugs and get news about new versions on Discord.
 
-[Join Discord](https://discord.gg/gRehxx43z)
+[Join Discord](https://discord.gg/qdMpXmJHdh)
