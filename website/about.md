@@ -2,11 +2,9 @@
 
 Robo Violence 2 is a free top-down multiplayer arena shooter. Players drive armed balls through small arenas and play capture the flag, team deathmatch or free for all against each other.
 
-We continue the story of BaboViolent 2 on a modern base, with one codebase for Windows, macOS and Linux, plus game servers hosted by us or other players.
-
 ## Credits
 
-Robo Violence 2 is a fork of **BaboViolent 2**, the best "balls with guns" game ever, built on its GPLv3 source release: [github.com/Daivuk/BaboViolent2](https://github.com/Daivuk/BaboViolent2). Big thanks to authors and to everyone who made BaboViolent 2 possible.
+Robo Violence 2 is built on the GPLv3 source release of **BaboViolent 2**, the best "balls with guns" game ever: [github.com/Daivuk/BaboViolent2](https://github.com/Daivuk/BaboViolent2). Big thanks to authors and to everyone who made BaboViolent 2 possible.
 
 ## More
 
