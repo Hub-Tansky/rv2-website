@@ -1,6 +1,6 @@
 // Website download logic and shared page chrome (website/, ADR 0029, 0035, 0001). Run: node --test tests/website/site.test.mjs
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { pages as htmlPages, toMarkdown } from '../../tools/website-markdown.mjs';
 import { BUTTONS, DISCORD_INVITE, DOWNLOADS, PLATFORMS, RELEASES_PAGE, detectOS, downloadOffer, downloadOffers, mailAddress, movedSection, newestRelease, pickAsset } from '../../website/site.js';
@@ -354,6 +354,85 @@ test('language preference follows browser order, including English, unless expli
   assert.equal(preferredLanguage('../untrusted', ['pl_PL']), 'pl');
   assert.equal(preferredLanguage(null, ['xx']), 'en');
   assert.equal(preferredLanguage(null, []), 'en');
+  assert.equal(preferredLanguage(null, ['sk-SK', 'en']), 'sk');
+  assert.equal(preferredLanguage('sk', ['en']), 'sk');
+  assert.equal(preferredLanguage(null, ['nn-NO', 'nb-NO', 'en']), 'nn');
+  assert.equal(preferredLanguage(null, ['nb-NO', 'nn-NO', 'en']), 'nb');
+  assert.equal(preferredLanguage(null, ['no-NO', 'nn-NO', 'en']), 'no');
+});
+
+test('catalog codes accept explicit scripts and reject unsafe paths', async () => {
+  const { isLanguageCode } = await import('../../tools/website-languages.mjs');
+  for (const code of ['pl', 'asa', 'pt-br', 'sr-latn', 'hi-latn-in']) assert.ok(isLanguageCode(code), code);
+  for (const code of ['', '../pl', 'sr-Latn', 'en/gb', 'en-us.json', 'hi-deva-in-extra']) assert.ok(!isLanguageCode(code), code);
+});
+
+test('language matching keeps explicit scripts without assuming them for a base language', async () => {
+  const { languages, preferredLanguage } = await import('../../website/language.js');
+  // Test negotiation even while a script-specific draft is waiting for review.
+  const original = { ...languages };
+  try {
+    languages['sr-latn'] = 'srpski (latinica)';
+    languages['hi-latn'] = 'Hindi (Latin)';
+    assert.equal(preferredLanguage(null, ['sr-Latn-RS', 'en']), 'sr-latn');
+    assert.equal(preferredLanguage(null, ['HI_latn_IN', 'en']), 'hi-latn');
+    assert.equal(preferredLanguage(null, ['sr-RS', 'en']), 'en');
+    assert.equal(preferredLanguage(null, ['hi-IN', 'en']), 'en');
+    assert.equal(preferredLanguage(null, ['sr-Cyrl-RS', 'en']), 'en');
+    assert.equal(preferredLanguage(null, ['hi-Deva-IN', 'en']), 'en');
+    assert.equal(preferredLanguage('en', ['hi-Latn']), 'en');
+  } finally {
+    for (const code of Object.keys(languages)) if (!Object.hasOwn(original, code)) delete languages[code];
+    Object.assign(languages, original);
+  }
+});
+
+test('the translation review inventory ships complete catalogs and excludes deferred languages', async () => {
+  const { languages, validTranslation } = await import('../../website/language.js');
+  const { extract, check, isLanguageCode } = await import('../../tools/website-languages.mjs');
+  const { catalogs, deferredCatalogs } = JSON.parse(read('docs/translation-review.json'));
+  assert.equal(catalogs.length, 52, 'the owner selected 52 complete choices including English');
+  assert.equal(catalogs.length + deferredCatalogs.length, 105, 'preserve the original request in the inventory');
+  assert.equal(new Set([...catalogs, ...deferredCatalogs].map(({ code }) => code)).size, 105);
+  assert.deepEqual(readdirSync(new URL('website/languages/', root)).filter((name) => name.endsWith('.json')).sort(), catalogs.filter(({ code }) => code !== 'en').map(({ code }) => code + '.json').sort());
+  for (const { code, state } of deferredCatalogs) {
+    assert.equal(state, 'deferred-by-owner', code);
+    assert.ok(!Object.hasOwn(languages, code), code);
+  }
+  assert.deepEqual(catalogs.filter(({ enabled }) => enabled).map(({ code }) => code).sort(), Object.keys(languages).sort());
+  const entries = extract();
+  for (const item of catalogs) {
+    const { code, enabled } = item;
+    assert.ok(isLanguageCode(code), code);
+    if (code === 'en') continue;
+    const catalog = JSON.parse(read('website/languages/' + code + '.json'));
+    const values = Object.values(catalog);
+    const uncertain = values.filter((text) => text === '').length;
+    assert.equal(item.total, values.length, code);
+    assert.equal(item.uncertain, uncertain, code);
+    assert.equal(item.translated, values.length - uncertain, code);
+    assert.equal(item.invalid, 0, code);
+    for (const [source, text] of Object.entries(catalog)) {
+      assert.ok(text === '' || validTranslation(source, text), code + ': ' + source);
+      if (code === 'hi-latn' || code === 'sr-latn') {
+        assert.ok(!/[\p{Script=Devanagari}\p{Script=Cyrillic}]/u.test(text), code + ': explicit Latin script: ' + source);
+      }
+      // Polish predates this batch and must keep its existing translations.
+      if (text && code !== 'pl') {
+        for (const literal of ['Robo Violence 2', 'BaboViolent 2', 'Windows', 'macOS', 'Linux', 'Discord', 'GitHub', 'Cloudflare', 'Turnstile', 'netcup GmbH', 'Backblaze', 'Apple Silicon', 'SmartScreen', 'Docker', 'GPLv3', 'SHA-256', '.bvm', '.deb', '.tar.gz', 'MB', 'kB', 'KB/s', 'TCP', 'x64', 'amd64', 'arm64', 'glibc', 'Enter']) {
+          if (source.includes(literal)) assert.ok(text.includes(literal), code + ': preserve ' + literal + ': ' + source);
+        }
+      }
+    }
+    assert.deepEqual(check(new Map([...entries].filter(([source]) => catalog[source])), catalog), [], code);
+    if (enabled) {
+      assert.equal(uncertain, 0, code);
+      assert.deepEqual(check(entries, catalog), [], code);
+      assert.equal(languages[code], item.name, code);
+    } else {
+      assert.ok((uncertain > 0 || item.state === 'needs-review') && item.reason, code);
+    }
+  }
 });
 
 test('each picker language covers current English and preserves placeholders, numbers and label limits', async () => {

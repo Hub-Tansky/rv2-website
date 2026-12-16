@@ -21,7 +21,7 @@
   const asset = (path) => `url("${new URL(path, base)}")`;
   const teko = (weight, file) => ({ fontFamily: 'Teko', fontWeight: weight, fontDisplay: 'swap', src: `${asset(`fonts/${file}`)} format("truetype")` });
   const barlow = (weight, file) => ({ fontFamily: 'Barlow Semi Condensed', fontWeight: weight, fontDisplay: 'swap', src: `${asset(`fonts/${file}`)} format("truetype")` });
-  const display = { fontFamily: 'Teko, system-ui, sans-serif', textTransform: 'uppercase', textWrap: 'balance' };
+  const display = { fontFamily: 'Teko, "Barlow Semi Condensed", system-ui, sans-serif', textTransform: 'uppercase', textWrap: 'balance' };
   // The game's menu plate: bevelled steel with a rivet in each corner. Browsers without corner-shape round the corners.
   const bevel = { borderRadius: '10px', cornerShape: 'bevel' };
   const rivet = (x, y) => `radial-gradient(circle at ${x} ${y}, #797672 0 1px, ${c.oil} 1.5px 2.5px, transparent 3px)`;
@@ -60,7 +60,7 @@
           amber: c.amber,
           link: c.amber,
         },
-        fontFamily: { display: ['Teko', 'system-ui', 'sans-serif'], sans: ['Barlow Semi Condensed', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'] },
+        fontFamily: { display: ['Teko', '"Barlow Semi Condensed"', 'system-ui', 'sans-serif'], sans: ['Barlow Semi Condensed', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'] },
       },
     },
     plugins: [
@@ -162,6 +162,7 @@
             padding: '0.25rem',
             borderRadius: '0.5rem',
             minWidth: '10rem',
+            maxWidth: 'calc(100vw - 2rem)',
             maxHeight: '65vh',
             overflowY: 'auto',
             '& button': { display: 'block', width: '100%', textAlign: 'start', padding: '0.5rem 0.875rem', minHeight: '44px' },

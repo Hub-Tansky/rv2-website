@@ -4,6 +4,10 @@
 
 For Polish corrections, edit [pl.json](../website/languages/pl.json). For another language, start with the blank `template.json` in the translation kit. Send back one UTF-8 JSON file named after the language, such as `pl.json` or `pt-br.json`, and the language name as it should appear in the menu, such as Polski or Português (Brasil). You can also send a partial file for review. Keep the English keys exactly as supplied.
 
+The [review inventory](translation-review.json) records 52 complete production choices, including English, and 53 languages deferred by the owner on 2026-12-16. The original request covered the 104 entries in the vault's “Available with the current fonts” list plus Slovak. Only completed, enabled catalogs are kept in `website/languages/` and deployed. Unfinished drafts were archived locally outside the deployment directory. English is the source; existing Polish translations are retained. The inventory retains selected English back-translations and review findings, so the review evidence remains available without the generated kit. Complete catalogs are machine drafts, pending native-speaker review. See [ADR 0009](decisions/0009-enable-complete-catalogs-and-preserve-explicit-scripts.md).
+
+Use lowercase script tags in file names: `sr-latn.json` and `hi-latn.json`. Their picker labels must identify Latin script. A browser preference such as `sr-Latn-RS` can match `sr-latn`; bare `sr` or `hi` does not assume Latin script. Slovak's uppercase Ľ falls back from Teko to the bundled Barlow font. New catalogs retain the kit's older About key for compatibility and also translate the current three-mode sentence; the English page remains the source.
+
 ```json
 {
   "Play now": "Zagraj teraz",
@@ -37,9 +41,17 @@ node tools/website-language-fit.mjs "$VAULT"
 
 The first tool writes `_site/translations/template.json`, `context.json` and an editable `pl.json` with matching translations filled in. It reports missing or invalid values in an existing catalog. Replace `pl` with another code for a new language. The second tool captures pages in English, each picker language and a bracketed test language (`qps`) stretched by about 40%. It checks four widths and saves phone and desktop screenshots under `_site/translations/<language>/<width>/`. The form runs with mock data. The test language is never offered to visitors.
 
+Screenshots taller than 8192 px are saved in consecutive parts: `<page>.png`, `<page>-2.png`, and so on. Review all parts, especially the console reference. Each part captures one viewport to avoid repeated sections in Chrome's tiled full-page output.
+
+A successful run writes `_site/translations/fit-result.json` with the checked languages, pages, widths and completion time. Recheck any catalog changed after that run before deployment.
+
+For an incremental review, supply comma-separated picker codes after the vault path, for example `node tools/website-language-fit.mjs "$VAULT" ga,oc`. The default checks every enabled language; the stretched test language is also checked in either mode.
+
 For an independent review, give a second model the translated values and context without English source text, then compare its English back-translation with the original. Check meaning, tone, links, numbers and legal scope. Ask a native speaker to spot-check the screenshots, the picker, installation steps, privacy policy and submission form. Record the reviewer, date, pages checked and corrections in the PR. The initial Polish catalog is a machine-translated test draft.
 
 To add a language, save the reviewed catalog in `website/languages/` and register its lowercase code and native name in `languages` in `website/language.js`. Run both tools again and `node --test tests/website/site.test.mjs`. Serve with `python3 -m http.server -d _site/preview` to try the built docs. Changed English automatically falls back to English until translated. Keep generated kits and screenshots out of Git. The original agreement and its acceptance record stay with the submission service.
+
+Before enabling a catalog, check it with the current `10-public/` directory, including every guide, and update its review entry. A complete catalog must pass the extractor's character limits and preserve placeholders and digits even for retained older keys. Never fill gaps by copying English or another language. The optional game adapter below still uses the game's own supported language and plural-rule set; website script-tag support does not extend that set.
 
 ## Optional game pipeline
 

@@ -1,6 +1,6 @@
 // Run from the repository root with Chrome installed. No live submissions or user data.
 import assert from 'node:assert/strict';
-import { cpSync, mkdirSync, readFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright-core';
 import { languages } from '../website/language.js';
 import { pages } from './website-markdown.mjs';
@@ -10,6 +10,10 @@ const dir = '_site/preview';
 cpSync('website', dir, { recursive: true });
 const articles = build(process.argv[2], dir);
 const paths = [...pages('website'), 'docs.html', ...articles.map((a) => 'docs/' + a.slug + '.html')];
+// Optional comma-separated codes let a review batch check newly completed
+// catalogs while the default still checks every picker language.
+const selected = process.argv[3] ? [...new Set(process.argv[3].split(','))] : Object.keys(languages);
+for (const code of selected) assert.ok(Object.hasOwn(languages, code), 'Unknown picker language: ' + code);
 const origin = 'https://roboviolence.com';
 const browser = await chromium.launch({ channel: 'chrome' });
 const failures = [];
@@ -31,7 +35,7 @@ try {
     }
     if (['cdn.tailwindcss.com', 'cdn.jsdelivr.net', 'img.shields.io'].includes(url.hostname)) return route.continue();
     if (url.hostname === 'submit.roboviolence.com') {
-      const json = url.pathname === '/api/me' ? { signed_in: true, username: 'Test' } : { version: 'test', confirmations: [] };
+      const json = url.pathname === '/api/me' ? { signed_in: true, id: '0', username: 'Test' } : { version: 'test', confirmations: [] };
       return route.fulfill({ json, headers: { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Credentials': 'true' } });
     }
     return route.abort();
@@ -39,6 +43,25 @@ try {
   const pick = async (label) => {
     await page.locator('.site-language summary').click();
     await page.getByRole('button', { name: label, exact: true }).click();
+  };
+  const capture = async (path) => {
+    const viewport = page.viewportSize();
+    const style = await page.addStyleTag({ content: '.site-header { position: static !important }' });
+    try {
+      // Capture one surface: Chrome's fullPage tiling can repeat the initial
+      // viewport instead of showing the lower sections of these pages.
+      const height = await page.evaluate(() => document.documentElement.scrollHeight);
+      // Long reference tables exceed Chrome's surface limit. Save consecutive
+      // parts rather than cropping the guide or relying on tiled capture.
+      for (let top = 0, part = 1; top < height; top += 8192, part++) {
+        await page.setViewportSize({ width: viewport.width, height: Math.min(8192, height - top) });
+        await page.evaluate((y) => window.scrollTo(0, y), top);
+        await page.screenshot({ path: part === 1 ? path : path.replace(/\.png$/, '-' + part + '.png'), fullPage: false });
+      }
+    } finally {
+      await style.evaluate((el) => el.remove());
+      await page.setViewportSize(viewport);
+    }
   };
   const wait = (code) => page.waitForSelector('html[lang="' + code + '"] .site-language button', { state: 'attached', timeout: 5000 });
   for (const path of paths) {
@@ -58,7 +81,7 @@ try {
       assert.equal(await page.locator('[data-label]').first().textContent(), 'Zagraj teraz');
     }
     await page.addStyleTag({ content: 'html { scroll-behavior: auto !important }' });
-    for (const code of [...Object.keys(languages), 'qps']) {
+    for (const code of [...selected, 'qps']) {
       stretch = code === 'qps';
       const lang = stretch ? 'pl' : code;
       await pick(languages[lang]);
@@ -82,7 +105,7 @@ try {
         if (width === 1366 || width === 360) {
           const folder = '_site/translations/' + code + '/' + width;
           mkdirSync(folder, { recursive: true });
-          await page.screenshot({ path: folder + '/' + file + '.png', fullPage: true, style: '.site-header { position: static !important }' });
+          await capture(folder + '/' + file + '.png');
         }
       }
     }
@@ -104,6 +127,10 @@ try {
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('.site-language').getAttribute('open'), null);
   assert.deepEqual(failures, []);
+  writeFileSync('_site/translations/fit-result.json', JSON.stringify({
+    completedAt: new Date().toISOString(), languages: selected,
+    pages: paths, widths: [360, 768, 1024, 1366],
+  }, null, 2) + '\n');
 } finally {
   await browser.close();
 }

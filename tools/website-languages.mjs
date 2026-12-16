@@ -12,6 +12,9 @@ import { join } from 'node:path';
 const read = (file) => readFileSync(file, 'utf8');
 const limits = { Download: 14, 'Find other players on Discord': 36, Docs: 14, About: 14, 'Play now': 18 };
 
+// Catalog paths use lowercase BCP 47 tags, including explicit Latin scripts.
+export const isLanguageCode = (code) => /^[a-z]{2,3}(?:-[a-z]{4})?(?:-[a-z]{2})?$/.test(code ?? '');
+
 export function extract(vault) {
   const entries = new Map();
   function add(screen, context, source) {
@@ -66,7 +69,7 @@ export function check(entries, catalog) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [, , language, vault] = process.argv;
-  if (!/^[a-z]{2,3}(-[a-z]{2})?$/.test(language ?? '') || language === 'en') throw new Error('Expected language code, e.g. pl');
+  if (!isLanguageCode(language) || language === 'en') throw new Error('Expected language code, e.g. pl or sr-latn');
   const entries = extract(vault);
   const target = 'website/languages/' + language + '.json';
   const catalog = existsSync(target) ? JSON.parse(read(target)) : {};

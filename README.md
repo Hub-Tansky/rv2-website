@@ -9,7 +9,7 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 - After any page change: `node tools/website-markdown.mjs` (rewrites the `<page>.md` copies; the tests fail on a stale copy).
 - Test: `npm ci`, then `node --test tests/website/site.test.mjs worker/test/worker.test.mjs` (Node 22). It downloads the game's `build.yml`; offline, point `RV2_BUILD_YML` at a local copy.
 - Preview with `python3 -m http.server -d website`. Language detection, the picker and other modules need HTTP.
-- [Translation instructions and model prompt](docs/translations.md). English is the source. Polish is the first test language. Run `node tools/website-languages.mjs pl <path-to-10-public>` after English changes.
+- [Translation instructions and model prompt](docs/translations.md). English is the source. The [review inventory](docs/translation-review.json) records 52 complete production choices, including English, and 53 deferred languages. Run `node tools/website-languages.mjs <code> <path-to-10-public>` after English changes.
 - `pages.yml` tests every PR and push, deploys `main`, and runs daily so a release file rename in the game repository shows up here.
 
 ## Files
@@ -35,6 +35,7 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `docs/ops/map-submissions.md` | Setting up, reviewing and operating map submissions |
 | `.github/workflows/worker.yml` | Tests the Worker on PRs; applies migrations and deploys it from `main` (ADR 0003) |
 | `docs/translations.md` | Translation file format, model instructions, review and optional game workflow |
+| `docs/translation-review.json` | Requested languages, catalog completeness and outstanding translation review |
 | `tools/website-languages.mjs` | Extract English, prepare a translation kit and check catalogs |
 | `tools/website-language-fit.mjs` | Chrome screenshots, language switching and layout tests with stretched text |
 | `tools/game-translation.py` | Optional adapter for the game’s ROBO-321 gettext pipeline |
@@ -46,6 +47,7 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `.github/workflows/pages.yml` | Tests on PRs, pushes and daily; deploys `website/` plus the docs built from rv2-docs to GitHub Pages from `main`, also on "Run workflow" and `repository_dispatch` `docs` (ADR 0029, 0001, 0004) |
 | `docs/decisions/` | Website ADRs ([index](docs/decisions/README.md)) |
 | [ADR 0008](docs/decisions/0008-localize-from-english-in-the-browser.md) | Browser localization and English fallback |
+| [ADR 0009](docs/decisions/0009-enable-complete-catalogs-and-preserve-explicit-scripts.md) | Complete catalogs in the picker, explicit script matching and bundled font fallback |
 | `AGENTS.md` | Rules for coding agents |
 | `PRODUCT.md` | Product context for design work: users, purpose, constraints, evidence on hand |
 | `DESIGN.md` | Visual system from the owner's style guide (rv2-docs vault) |

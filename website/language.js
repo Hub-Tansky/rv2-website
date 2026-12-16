@@ -1,5 +1,58 @@
 // English HTML is the source. Only load a catalog from this site's allowlist.
-export const languages = { en: 'English', pl: 'Polski' };
+export const languages = {
+  "en": "English",
+  "pl": "Polski",
+  "af": "Afrikaans",
+  "sq": "shqip",
+  "eu": "euskara",
+  "bs": "bosanski",
+  "kea": "kabuverdianu",
+  "ca": "català",
+  "ceb": "Cebuano",
+  "hr": "hrvatski",
+  "cs": "čeština",
+  "da": "dansk",
+  "et": "eesti",
+  "fo": "føroyskt",
+  "fil": "Filipino",
+  "fi": "suomi",
+  "fr": "français",
+  "gl": "galego",
+  "de": "Deutsch",
+  "hi-latn": "Hindi (Latin)",
+  "hu": "magyar",
+  "is": "íslenska",
+  "id": "Indonesia",
+  "ia": "interlingua",
+  "ie": "Interlingue",
+  "ga": "Gaeilge",
+  "it": "italiano",
+  "jv": "Jawa",
+  "ku": "kurdî (kurmancî)",
+  "lv": "latviešu",
+  "lt": "lietuvių",
+  "nds": "Neddersass’sch",
+  "lb": "Lëtzebuergesch",
+  "ms": "Melayu",
+  "mi": "Māori",
+  "nd": "isiNdebele",
+  "no": "norsk",
+  "nb": "norsk bokmål",
+  "nn": "norsk nynorsk",
+  "oc": "occitan",
+  "pt": "português",
+  "ro": "română",
+  "rm": "rumantsch",
+  "sr-latn": "srpski (latinica)",
+  "sl": "slovenščina",
+  "so": "Soomaali",
+  "es": "español",
+  "sw": "Kiswahili",
+  "sv": "svenska",
+  "gsw": "Schwiizertüütsch",
+  "tr": "Türkçe",
+  "sk": "slovenčina"
+};
 const preference = 'rv2.language';
 const supported = (tag) => Object.hasOwn(languages, tag);
 
@@ -7,10 +60,14 @@ export function preferredLanguage(saved, tags) {
   if (supported(saved)) return saved;
   for (const tag of tags) {
     if (!tag) continue;
-    const locale = tag.toLowerCase().replaceAll('_', '-');
-    if (supported(locale)) return locale;
-    const base = locale.split('-')[0];
-    if (supported(base)) return base;
+    let locale = tag.toLowerCase().replaceAll('_', '-');
+    // Keep an explicit script when dropping a region (sr-Latn-RS → sr-latn).
+    // A bare sr or hi must never select a Latin-script-only translation.
+    while (locale) {
+      if (supported(locale)) return locale;
+      const last = locale.lastIndexOf('-');
+      locale = last === -1 ? '' : locale.slice(0, last);
+    }
   }
   return 'en';
 }
@@ -155,7 +212,7 @@ export function setUpLanguage() {
   }
 
   function showChoices(language) {
-    summary.textContent = language.toUpperCase();
+    summary.textContent = language.split('-')[0].toUpperCase();
     summary.setAttribute('aria-label', translate('Site language: {language}', { language: languages[language] }));
     list.replaceChildren();
     for (const [code, name] of Object.entries({ '': translate('Automatic'), ...languages })) {
