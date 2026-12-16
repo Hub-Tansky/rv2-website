@@ -29,7 +29,7 @@
     },
     {
       "code": "sq",
-      "name": "shqip",
+      "name": "Shqip",
       "language": "Albanian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -45,7 +45,7 @@
     },
     {
       "code": "eu",
-      "name": "euskara",
+      "name": "Euskara",
       "language": "Basque",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -61,7 +61,7 @@
     },
     {
       "code": "bs",
-      "name": "bosanski",
+      "name": "Bosanski",
       "language": "Bosnian (Latin)",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -77,7 +77,7 @@
     },
     {
       "code": "kea",
-      "name": "kabuverdianu",
+      "name": "Kabuverdianu",
       "language": "Cape Verdean Creole",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -260,7 +260,7 @@
     },
     {
       "code": "ca",
-      "name": "català",
+      "name": "Català",
       "language": "Catalan",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -463,7 +463,7 @@
     },
     {
       "code": "hr",
-      "name": "hrvatski",
+      "name": "Hrvatski",
       "language": "Croatian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -479,7 +479,7 @@
     },
     {
       "code": "cs",
-      "name": "čeština",
+      "name": "Čeština",
       "language": "Czech",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -495,7 +495,7 @@
     },
     {
       "code": "da",
-      "name": "dansk",
+      "name": "Dansk",
       "language": "Danish",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -518,7 +518,7 @@
     },
     {
       "code": "et",
-      "name": "eesti",
+      "name": "Eesti",
       "language": "Estonian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -534,7 +534,7 @@
     },
     {
       "code": "fo",
-      "name": "føroyskt",
+      "name": "Føroyskt",
       "language": "Faroese",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -733,7 +733,7 @@
     },
     {
       "code": "fi",
-      "name": "suomi",
+      "name": "Suomi",
       "language": "Finnish",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -749,7 +749,7 @@
     },
     {
       "code": "fr",
-      "name": "français",
+      "name": "Français",
       "language": "French",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -765,7 +765,7 @@
     },
     {
       "code": "gl",
-      "name": "galego",
+      "name": "Galego",
       "language": "Galician",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -813,7 +813,7 @@
     },
     {
       "code": "hu",
-      "name": "magyar",
+      "name": "Magyar",
       "language": "Hungarian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -829,7 +829,7 @@
     },
     {
       "code": "is",
-      "name": "íslenska",
+      "name": "Íslenska",
       "language": "Icelandic",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -861,7 +861,7 @@
     },
     {
       "code": "ia",
-      "name": "interlingua",
+      "name": "Interlingua",
       "language": "Interlingua",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -1251,7 +1251,7 @@
     },
     {
       "code": "it",
-      "name": "italiano",
+      "name": "Italiano",
       "language": "Italian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -1452,7 +1452,7 @@
     },
     {
       "code": "ku",
-      "name": "kurdî (kurmancî)",
+      "name": "Kurdî (kurmancî)",
       "language": "Kurdish (Kurmanji, Latin)",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -1635,7 +1635,7 @@
     },
     {
       "code": "lv",
-      "name": "latviešu",
+      "name": "Latviešu",
       "language": "Latvian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -1651,7 +1651,7 @@
     },
     {
       "code": "lt",
-      "name": "lietuvių",
+      "name": "Lietuvių",
       "language": "Lithuanian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2080,7 +2080,7 @@
     },
     {
       "code": "nd",
-      "name": "isiNdebele",
+      "name": "IsiNdebele",
       "language": "North Ndebele",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2270,7 +2270,7 @@
     },
     {
       "code": "no",
-      "name": "norsk",
+      "name": "Norsk",
       "language": "Norwegian (generic)",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2286,7 +2286,7 @@
     },
     {
       "code": "nb",
-      "name": "norsk bokmål",
+      "name": "Norsk bokmål",
       "language": "Norwegian Bokmål",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2302,7 +2302,7 @@
     },
     {
       "code": "nn",
-      "name": "norsk nynorsk",
+      "name": "Norsk nynorsk",
       "language": "Norwegian Nynorsk",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2318,7 +2318,7 @@
     },
     {
       "code": "oc",
-      "name": "occitan",
+      "name": "Occitan",
       "language": "Occitan",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2527,7 +2527,7 @@
     },
     {
       "code": "pt",
-      "name": "português",
+      "name": "Português",
       "language": "Portuguese",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2543,7 +2543,7 @@
     },
     {
       "code": "ro",
-      "name": "română",
+      "name": "Română",
       "language": "Romanian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2559,7 +2559,7 @@
     },
     {
       "code": "rm",
-      "name": "rumantsch",
+      "name": "Rumantsch",
       "language": "Romansh",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2746,7 +2746,7 @@
     },
     {
       "code": "sr-latn",
-      "name": "srpski (latinica)",
+      "name": "Srpski (latinica)",
       "language": "Serbian (Latin only)",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2762,7 +2762,7 @@
     },
     {
       "code": "sl",
-      "name": "slovenščina",
+      "name": "Slovenščina",
       "language": "Slovenian",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2963,7 +2963,7 @@
     },
     {
       "code": "es",
-      "name": "español",
+      "name": "Español",
       "language": "Spanish",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -2995,7 +2995,7 @@
     },
     {
       "code": "sv",
-      "name": "svenska",
+      "name": "Svenska",
       "language": "Swedish",
       "enabled": true,
       "state": "complete-machine-draft",
@@ -3210,7 +3210,7 @@
     },
     {
       "code": "sk",
-      "name": "slovenčina",
+      "name": "Slovenčina",
       "language": "Slovak",
       "enabled": true,
       "state": "complete-machine-draft",
