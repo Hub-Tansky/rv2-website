@@ -25,7 +25,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "db5d6f4b661cac9b61d9d741cf529cc7540eae22ac149445ed4230c283dc1321"
+      "catalogSHA256": "fb90ec045628244bd17f49abcfe6e3ce03ee99721ed24ce2aa97ca8350e106e6"
     },
     {
       "code": "sq",
@@ -41,7 +41,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "00030f97454d3023a79ac4df49a4ce638d4f39ddaedc5e6fed291bfb25deca23"
+      "catalogSHA256": "499022e4290a5912da20a69aded83b659e9566444a259ce157e51c4f30b05864"
     },
     {
       "code": "eu",
@@ -57,7 +57,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d1f9a88a62a01b0c2a7cd6c1a229b03b793bff5dd970e5670942bb0ec1c05078"
+      "catalogSHA256": "1da354749241a1d57817717bb561e3d45ba565695fe4932ac2f1fb225cb3ef9c"
     },
     {
       "code": "bs",
@@ -73,7 +73,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "73bd37c3eb3d3f91d0a2e06b10eb274c365e325fd2c934399441f57123d2cc03"
+      "catalogSHA256": "070ba990085bfe17d70bf9ff1afd4f5494ffc7b76c11ce5066fd442d2c5aa8ea"
     },
     {
       "code": "kea",
@@ -256,7 +256,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "53a390f555204ada80bf52dc0d0a5abc8944e0b547e28a4d9d1beee57dd31ed6"
+      "catalogSHA256": "74549f23eb5b7d846c480c302d6f48555f01327a0d586d195b61a3e6e3411325"
     },
     {
       "code": "ca",
@@ -272,7 +272,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "8f70e60db4dc1b93f30131a7b62623cfabd693af253ef44076430d4aba04cad1"
+      "catalogSHA256": "ad5f57a246dcea837f608be7c7d64044c9aba58da137262dd02f5dd795139421"
     },
     {
       "code": "ceb",
@@ -459,7 +459,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "820ee8b1703b671f67aec5780f16e3845d8f42dd9e1a99e0f4029f556a4a5490"
+      "catalogSHA256": "e47e318edb7cbc079862bb8706343ff75b073d89ff2a15a9ebbe7c211b8b5814"
     },
     {
       "code": "hr",
@@ -475,7 +475,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d6b94b9d5d29c8eaaea89a15a46048d2911438ff7816ca713c0714ad492d6388"
+      "catalogSHA256": "b8cd6f1c2e3c910a6061f4e8eb2f88fe1cd347be5f3d24bc67e61b8ae461d6ba"
     },
     {
       "code": "cs",
@@ -491,7 +491,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions; cookie wording neutralized.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "6fdd492fee68a5498051935841965272769c35986d234ccbe5a36eead64cbb11"
+      "catalogSHA256": "0bfa337e99ec5bd77926f53d4c2501161b5554f0d5465cf8fa145bfd126c29de"
     },
     {
       "code": "da",
@@ -507,7 +507,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "9a816bd61d335f19c0a184ea37c9931f6f92d465f13ab4b291cd015d9cabf66a"
+      "catalogSHA256": "b215d80a76fdc2e17b67449744bb7870f84895ba7946a40f0cd8d4c514341629"
     },
     {
       "code": "en",
@@ -530,7 +530,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "9948a2f652cc2a331246d93e651cde3ab7e9e2fe7962b9f5b6b31d399122b7b5"
+      "catalogSHA256": "50d8ed987a5bca1eef0e1db85cc3b62ab8652fa8cae336455f734736ef02cc82"
     },
     {
       "code": "fo",
@@ -713,7 +713,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "dd4486d228556d06fec3ef08169c0b1f1727c0c670375e9baa12c97672473cd2"
+      "catalogSHA256": "2cfa21d1290aed5450c18b6d9a5d78d068d7edcc035d3cd029742cdef8cdfec7"
     },
     {
       "code": "fil",
@@ -729,7 +729,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "3065c43b9b0cea7a5d1ad4c991d8c14a58f6d2b8529b00c7c7329ae9275fdaff"
+      "catalogSHA256": "21a0c0338dbbc0b117a8b04ec2b74ddb5788e1c905902c80d16c0996c63309bd"
     },
     {
       "code": "fi",
@@ -745,7 +745,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "070364b0fd9e9722f0940ebaba8bf94e92e2d5d2636ac4f0bcffe9a12376062e"
+      "catalogSHA256": "e99024e7ba37765e4099c09c019fd62e0d14ce18dfd91b771fb2e520630b2505"
     },
     {
       "code": "fr",
@@ -761,7 +761,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "ae8eb9b4024f3013a7567ffd0947aab0446ce8e3d6ce267b2ffa4d321ce40e7c"
+      "catalogSHA256": "0a98fcffc0c221cbf3d0b32723ad2bbe6f7e2488214024da5991540ffc6838dc"
     },
     {
       "code": "gl",
@@ -777,7 +777,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "ea8ad829c1f5ca872e24192c88d30fed5f24e2adecd1d4b0069283f0e4bd57d8"
+      "catalogSHA256": "a5f81872ae54dcfaf3f76dcef06366f88e01c23e93391fd95d039b00b23b2154"
     },
     {
       "code": "de",
@@ -793,7 +793,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "27dde2894feb66d53d6555ef1ea0af82e6723331a343dd943f5ea9f97cba1cda"
+      "catalogSHA256": "5012d446e7253a480c71776c315eb253ed8a97b26bd9aa0ce4c14520db7a204e"
     },
     {
       "code": "hi-latn",
@@ -809,7 +809,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "f313779befcc171f9953e29f4d2b03802528659527532234f0caa2e9d5fbc3cf"
+      "catalogSHA256": "59408e98b9b62826239c9ed9c297ce0ee576ca79929cdc4c41e08e9a7e7889a1"
     },
     {
       "code": "hu",
@@ -825,7 +825,7 @@
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; map-size wording smoothed.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "802b4c54ff2b824cb272909853278408a1887b474ae63ddbdedd2f0450bc4e06"
+      "catalogSHA256": "071b8888e228f97c408aa6230a15b0eea4ca3fde228486b81a4aedc7c76d9093"
     },
     {
       "code": "is",
@@ -841,7 +841,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "6b3eab273ce2141e56a6d437b266bdeb6e285ca64e5a459131f37541b5fbca0e"
+      "catalogSHA256": "c19c30534ca14cdb358434233a78f74960364e36e62731f7d15b72ee1f7447a6"
     },
     {
       "code": "id",
@@ -857,7 +857,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "1683355420706ac7017b499782898dca11c74d34c9ce0a23459edac59805acd8"
+      "catalogSHA256": "b24f37ac6e6c23241a0654e5ffa3c5d09f1248ef1c35d4737b8168bbb06427ba"
     },
     {
       "code": "ia",
@@ -873,7 +873,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "03ab43d32ad99c884e7ba6ed2ea014c9085b13c9a1d72e85dfa83614b1e51f97"
+      "catalogSHA256": "823b602a4f417f61fbe120ed197cc8c78103cbd86b4e68bd44a0171cc3025614"
     },
     {
       "code": "ie",
@@ -1056,7 +1056,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "6b289ed03daa88fcc68204a179eb0d0f9d9b9478c06d0bf6e0fa908d0f07c33b"
+      "catalogSHA256": "3c760263f732affd99c825ae0615e8821db40e455ff6ecde725614d4290fe104"
     },
     {
       "code": "ga",
@@ -1247,7 +1247,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "d498f93a9177c247a0d5532b543da7e2e958f3f2dde949b02a06e6f33bd77c8b"
+      "catalogSHA256": "3b8d18dd14e07251a60cb01b709456a2ec72c5a800dd0c5e168cd57e2bae8d34"
     },
     {
       "code": "it",
@@ -1263,7 +1263,7 @@
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; crediting wording clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "2c167381b267c0abec5492a5ce911d2b96d02175e3fe338a18f8240421102804"
+      "catalogSHA256": "b89236e2e73423bbf63889b88a7a2679ca6e4f487f4d497c9c88ba3300ed1b15"
     },
     {
       "code": "jv",
@@ -1448,7 +1448,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "acd58e896c7f6e41337d12cce3dcc6dc8982202071a0fdad45dcf56d556b68fc"
+      "catalogSHA256": "ac156c920e2e152464363d9dd405cb22e4d7ee3a99f4308bda121d1f58197f7b"
     },
     {
       "code": "ku",
@@ -1631,7 +1631,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "1755c8db5c72690deb3a1d7f98f412eca70517ec0bd6831bc948296c159db4c5"
+      "catalogSHA256": "11308c380f28bce3166495f343874a34dc3e2928b307c63e81f1867a588b1e8b"
     },
     {
       "code": "lv",
@@ -1647,7 +1647,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "8c39652d680cc7e5bb78748ecc8470341d4f7ea7c536eb7afa26602f863b3cf4"
+      "catalogSHA256": "ed759f0586fbeec0ed25d86c7f802117edbd4b05e74b7517715f3bcbca3ac992"
     },
     {
       "code": "lt",
@@ -1663,7 +1663,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "84643cdbac063bcd73663941cb24da7e73b2eb3788f11e56eec4c6610312eeb8"
+      "catalogSHA256": "f2e96d8c682c7c61cc34dc319f61229789d67b83cee8a8395f1f4be7aa2048f1"
     },
     {
       "code": "nds",
@@ -1849,7 +1849,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "020bdc4d36c95e0d6baf83d8ce009517b42bcd7ac1b139d1774a104b7f4498ef"
+      "catalogSHA256": "1ba0186d84261ec1797bac52f2ed6601c84ccd479d6d5d6ac83a097a1c8d12f8"
     },
     {
       "code": "lb",
@@ -1865,7 +1865,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "75051d02d4e2dada0371a20e5b98fda51cde3ffaedcc9ec47688791a145f362b"
+      "catalogSHA256": "de7524fe82cc995e099713f9eca9e4515b29ea3e5e1e420088cf769f1a32b804"
     },
     {
       "code": "ms",
@@ -1881,7 +1881,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d11eb8b8d9a6ef424768732a0f79088a921eb4b5b3fe1bc6025eda913fe8d813"
+      "catalogSHA256": "20e9e72c1f22b0f65ae074d47a51b863e1bb5224ba895cc0c25c0d7332721038"
     },
     {
       "code": "mi",
@@ -2076,7 +2076,7 @@
         "nativeReview": "pending",
         "catalogEntriesRead": 523
       },
-      "catalogSHA256": "e6a54696e9e04e880e5850d2b3eadabab36a4784c76fe2e73779a2d5e2ac4450"
+      "catalogSHA256": "1d2e8e9ebaf6c52a5da89d71ffc7ccf739bdd21f6bb26d324f5d0469b664d73f"
     },
     {
       "code": "nd",
@@ -2266,7 +2266,7 @@
         },
         "nativeReview": "pending"
       },
-      "catalogSHA256": "fb030533c1fa12d49ea3b7c969441607caedaac78e1ba96f34bb4c85a8249bba"
+      "catalogSHA256": "161aae104a4e8500e6d59204b99d2cf87f53b38f37692399309c4b06769c17b9"
     },
     {
       "code": "no",
@@ -2282,7 +2282,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "672acd631f12be24d98cdbb166847eee6c1445a1e55ba9ffcad47625dd31a500"
+      "catalogSHA256": "9e99b8bfa887ee3334948bca2d4f1a65022a4be4333651e7aabb01b4af5d3564"
     },
     {
       "code": "nb",
@@ -2298,7 +2298,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "5b1615718ae98a68765ed15e80b336cacc395f6995f3836936c893b529255ecc"
+      "catalogSHA256": "9a8d36357bf007300d233e7e777f7c9becd3aefecfb6f88489922a24ac414b9c"
     },
     {
       "code": "nn",
@@ -2314,7 +2314,7 @@
       "invalid": 0,
       "review": "Independent agent spot review of 22 guide, privacy, submission and admin entries; provider and imperative wording clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "c39a4a3c76bdac5129603c8ac37de26341bfe27fd0a5c44fd5c0a279887c63b6"
+      "catalogSHA256": "cae854eb56972b7f67d3b7152a830af0b6d2ec3713a17d802d7d00671fd666b5"
     },
     {
       "code": "oc",
@@ -2507,7 +2507,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "5dc56d7e0cc826de05014416afde1b928a378b938f1741af92145cd65aad5cad"
+      "catalogSHA256": "6b098fb8e77438545cacfe2e77f9d9757548a48f49dc630a0429cf4f110af605"
     },
     {
       "code": "pl",
@@ -2523,7 +2523,7 @@
       "invalid": 0,
       "review": "Existing machine-translated catalog preserved as requested; native review pending. Existing localized name spelling retained.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "cbb6ecc825cd6b4d8af8e79927a04f62e8bf60e268277552957762bed94586a4"
+      "catalogSHA256": "dd6e4c5bdc554e5c26f9fdf2b8cb67296a097b53b2a5a62a9a90ca6b41ddc5c6"
     },
     {
       "code": "pt",
@@ -2539,7 +2539,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "fe488bdf0f08e9e76ddeb5097ce4763bee413dbabcc126a37d42e6487d81d059"
+      "catalogSHA256": "e4765d4bfeeaeee33d5b859fdd1a8332d7d2d105dd23e202e1d6c703ba9d9376"
     },
     {
       "code": "ro",
@@ -2555,7 +2555,7 @@
       "invalid": 0,
       "review": "Independent agent spot review of 22 guide, privacy, submission and admin entries; integrated-server terminology clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d07bf9b78410a34e64b765c4bb64587f37235ea3f26da32cd533247a2dce6dc2"
+      "catalogSHA256": "99caa5ec66f956c5a5f021af18ae2b9ac588787e1dbc41b374fc711b4cfc2d86"
     },
     {
       "code": "rm",
@@ -2742,7 +2742,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "3a663351d9dca4564ac2a2ea9278f281d9a9d46cf423cb40972b743380b79bc0"
+      "catalogSHA256": "6982114ad22501655f13fac611ba550ca7ca30cfe73e2d9ab5cdbe2239a505c4"
     },
     {
       "code": "sr-latn",
@@ -2758,7 +2758,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "5758914c362b13bf3fa5515008e2d261bb40ab0ffd0f633933580266ac0e292c"
+      "catalogSHA256": "934c06d74eade383da7aa55c667d5abca0836e0f65c93c62efc2f208295cabff"
     },
     {
       "code": "sl",
@@ -2774,7 +2774,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "c95edd9bb1cd79b31df7702730058aeead012e3b6d6998f6dcec3e1f0281d67c"
+      "catalogSHA256": "e94367d805a2a072eb94b5b9f6ea8ef2de196298475e72fcae1886a3421c22d8"
     },
     {
       "code": "so",
@@ -2959,7 +2959,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "eed916cef7ad1ad29c1549b208537a695bf057127b4d200c364e906eb768c557"
+      "catalogSHA256": "04e91b36ed8205dfc5d994f260a5c84ee7bb22f06394be2e4fb52c29dc894544"
     },
     {
       "code": "es",
@@ -2975,7 +2975,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "b5a855eab175737c408cb408827ea458bc7855366246aa32bf7387a0df2f8a93"
+      "catalogSHA256": "5ef78f55b57e40a361fa57c802adaf3c788c4281b96baccf2fd7984821947ea2"
     },
     {
       "code": "sw",
@@ -2991,7 +2991,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "999b746212a0175eb2e16b6313d44d3792e71db04d7d2f805b38e1f71b28cc3f"
+      "catalogSHA256": "b7fe085636fcf8d3026d9c314745920685ee3555d22ecdf23809727f88c8d4f5"
     },
     {
       "code": "sv",
@@ -3007,7 +3007,7 @@
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d8eaee7690c36e150f53123ab05b3af212213242aa8bc55bd0322504a497935a"
+      "catalogSHA256": "73e19b210c1f9d229a9a40880ea8482163ccdceae1859a65ed9345bce73e5147"
     },
     {
       "code": "gsw",
@@ -3190,7 +3190,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "f20d4aac18fb4d30c42fdb28c6ce93efa0437adcb01ca255d62e6809d3622239"
+      "catalogSHA256": "78f76dea8560dc64afadba8817c0600b6e555b3f19066184c953e32e9ddd0975"
     },
     {
       "code": "tr",
@@ -3206,7 +3206,7 @@
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "7baeaf994778835a4e1659b142d6b7b8b0267d78dc211800a44c9c8f4717dabe"
+      "catalogSHA256": "4c43dde97c3cf7a58150de0c4b6e6522a9995002cda72b3c4faf13770b094a41"
     },
     {
       "code": "sk",
@@ -3222,7 +3222,7 @@
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; acceptance-record tense and cookie wording corrected.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "ae5853bd1d94cade0558008212b6a739f6677b015457e1cbe924d352ff7b5363"
+      "catalogSHA256": "375484d9bfbff533fa5b13d7cb7e90e033c8879579e0eaed21761aec41864dd6"
     }
   ],
   "validation": {

@@ -284,7 +284,7 @@
   "Is Robo Violence 2 free?": "Robo Violence 2 ücretsiz mi?",
   "Yes. The code is GPLv3.": "Evet. Kod GPLv3 lisanslıdır.",
   "Is it BaboViolent 2?": "Bu BaboViolent 2 mi?",
-  "Robo Violence 2 is built on the GPLv3 source code of BaboViolent 2. Art, sounds and maps are new; the original BaboViolent 2 assets and maps are not used or supported.": "Robo Violence 2, BaboViolent 2'nin GPLv3 kaynak koduna dayanır. Görseller, sesler ve haritalar yenidir; özgün BaboViolent 2 içerikleri ve haritaları kullanılmaz veya desteklenmez.",
+  "Robo Violence 2 is built on the GPLv3 source release of BaboViolent 2. Art, sounds and maps are new; the original BaboViolent 2 assets and maps are not used or supported.": "Robo Violence 2, BaboViolent 2'nin GPLv3 kaynak koduna dayanır. Görseller, sesler ve haritalar yenidir; özgün BaboViolent 2 içerikleri ve haritaları kullanılmaz veya desteklenmez.",
   "Where do the maps come from?": "Haritalar nereden geliyor?",
   "The official servers rotate the project's own maps, which come with every download. Community maps are welcome: {a1}submit a map{enda1}.": "Resmî sunucular, her indirmeye dahil olan projenin kendi haritalarını sırayla oynatır. Topluluk haritaları da bekliyoruz: {a1}harita gönder{enda1}.",
   "Windows or macOS says the app is unsafe. What now?": "Windows veya macOS uygulamanın güvensiz olduğunu söylüyor. Ne yapmalıyım?",
