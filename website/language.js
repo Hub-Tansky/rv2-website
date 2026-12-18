@@ -215,7 +215,8 @@ export function setUpLanguage() {
     summary.textContent = language.split('-')[0].toUpperCase();
     summary.setAttribute('aria-label', translate('Site language: {language}', { language: languages[language] }));
     list.replaceChildren();
-    for (const [code, name] of Object.entries({ '': translate('Automatic'), ...languages })) {
+    const sortedLanguages = Object.entries(languages).sort(([, a], [, b]) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+    for (const [code, name] of [['', translate('Automatic')], ...sortedLanguages]) {
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = name;
