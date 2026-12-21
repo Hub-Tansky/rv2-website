@@ -206,14 +206,6 @@
           '.title': { ...display, fontSize: 'clamp(2.75rem, 11vw, 4.25rem)', fontWeight: '700', lineHeight: '0.86', color: c.fg },
           '.heading': { ...display, fontWeight: '700', fontSize: 'clamp(2.5rem, 5vw, 3.75rem)', lineHeight: '0.95' },
           '.subheading': { ...display, fontWeight: '600', fontSize: '1.9rem', lineHeight: '1' },
-          '.arena': {
-            position: 'relative',
-            display: 'block',
-            overflow: 'hidden',
-            aspectRatio: '16 / 9',
-            maxHeight: '42rem',
-          },
-          '.arena-floor': { position: 'absolute', inset: '-2%', width: '104%', maxWidth: 'none', height: '104%', objectFit: 'cover', objectPosition: 'center', transform: 'translate(var(--pan-x, 0), var(--pan-y, 0))', transition: 'transform 600ms cubic-bezier(0.16, 1, 0.3, 1)' },
           '.arena-caption': { display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.25rem 1rem', borderTop: `1px solid ${c.line}`, background: c.oil, padding: '0.5rem 0.75rem', color: c.fg, fontSize: '0.875rem', lineHeight: '1.25' },
           // Forms (submit-map.html): labelled fields, hints and the error line under a field
           '.field': { display: 'block', margin: '0 0 1.25rem' },

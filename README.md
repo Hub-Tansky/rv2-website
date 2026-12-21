@@ -22,7 +22,7 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `website/privacy.html` | Privacy policy (GDPR): data processed by the game, servers and website, legal basis, hosting, retention, rights (RoboViolence2 ADR 0034) |
 | `website/submit-map.html` | Map submission form: Discord sign-in, `.bvm` upload, third-party asset disclosures, agreement acceptance, receipt (ADR 0003) |
 | `website/submit-map.js` | Drives the form against the submission service at submit.roboviolence.com; loads Turnstile only after sign-in |
-| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, landing page arena, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
+| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
 | `website/language.js`, `website/languages/*.json` | Browser language matching, picker, local preference and pretranslated text (ADR 0008) |
 | `website/theme.js` | Tailwind Play CDN theme for every page: palette, layout steps, page chrome and shared component classes (ADR 0035) |
 | `website/*.md` | Markdown copies of each page for AI agents, from `tools/website-markdown.mjs` |

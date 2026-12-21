@@ -106,7 +106,7 @@ The landing title scales from 2.75rem to 4.25rem with a line height of 0.86. Sec
 
 ## Layout
 
-Content sits in a 1200px column. The landing page opens with the game title, product description and download action on one steel plate. The Scrap Deck match capture has a caption just below the image and shifts slightly with the pointer when reduced motion is off. A centered YouTube play control has been approved for when a gameplay video is available. A shorter Wasteland section uses a second capture as a decorative backdrop for the three steps to play. Both images include proposed Map C wall sprays composited onto live captures. The game camera looks straight down, the tiles are square and a ball is half a tile across. Floor seams fall on tile borders. Game menu and HUD layout follows ROBO-305, ROBO-262 and ROBO-263.
+Content sits in a 1200px column. The landing page opens with the game title, product description and download action on one steel plate. The Scrap Deck match capture stays still and shows the full frame, with its caption directly below. A centered YouTube play control has been approved for when a gameplay video is available. A shorter Wasteland section uses a second capture as a decorative backdrop for the three steps to play. Both images include proposed Map C wall sprays composited onto live captures. The game camera looks straight down, the tiles are square and a ball is half a tile across. Floor seams fall on tile borders. Game menu and HUD layout follows ROBO-305, ROBO-262 and ROBO-263.
 
 ## Elevation & Depth
 

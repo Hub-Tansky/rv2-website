@@ -125,18 +125,6 @@ function setUpMenu() {
   document.addEventListener('keydown', (event) => event.key === 'Escape' && show(false));
 }
 
-// The landing page's arena shifts a little against the pointer, like a camera following the aim.
-function setUpArena() {
-  const arena = document.querySelector('[data-arena]');
-  if (!arena || !matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) return;
-  arena.addEventListener('pointermove', (event) => {
-    const box = arena.getBoundingClientRect();
-    const shift = (at, size) => `${((0.5 - at / size) * Math.min(size * 0.04, 36)).toFixed(1)}px`;
-    arena.style.setProperty('--pan-x', shift(event.clientX - box.left, box.width));
-    arena.style.setProperty('--pan-y', shift(event.clientY - box.top, box.height));
-  });
-}
-
 // Links to the old install section of the landing page (roboviolence.com/#install) go to the install guide.
 export function movedSection(hash) {
   return hash === '#install' ? 'install.html' : null;
@@ -166,7 +154,6 @@ async function main() {
   setUpLanguage();
   globalThis.lucide?.createIcons();
   setUpMenu();
-  setUpArena();
   setUpDiscord();
   setUpMail();
   const downloadLinks = document.querySelectorAll('[data-download]');
