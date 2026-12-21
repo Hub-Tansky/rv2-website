@@ -101,9 +101,15 @@
     </div>
   </section>
 
-  <section class="site-container pt-6 md:pt-8" aria-label="Scrap Deck gameplay preview">
-    <img class="block h-auto w-full" src="img/art/gameplay-scrap-deck.webp" width="1920" height="1080" alt="Red and blue robot balls fight at a flag base on Scrap Deck.">
-    <p class="arena-caption"><span>Scrap Deck</span> <span>Gameplay capture · Map C wall-spray preview</span></p>
+  <section class="site-container pt-6 md:pt-8" id="gameplay">
+    <div class="gameplay-preview" role="group" aria-label="Scrap Deck gameplay preview">
+      <img class="block h-auto w-full" src="img/art/gameplay-scrap-deck.webp" width="1920" height="1080" alt="Red and blue robot balls fight at a flag base on Scrap Deck.">
+      <button class="gameplay-play" type="button" aria-label="Watch gameplay on YouTube" hidden></button>
+    </div>
+    <p class="arena-caption">
+      <span>Scrap Deck</span> <span>Gameplay capture · Map C wall-spray preview</span>
+      <a class="link" href="https://youtu.be/cCfZieazjRM" target="_blank" rel="noopener noreferrer" translate="no">YouTube</a>
+    </p>
   </section>
 
   <!-- Hook for the "Server status feed" item: master status and players online from status.json, every 15 minutes. -->

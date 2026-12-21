@@ -150,6 +150,36 @@ test('the install page populates its download list without a Play now button', a
   }
 });
 
+test('the homepage loads the YouTube player only on play and keeps a direct link', async () => {
+  const { parseHTML } = await import('linkedom');
+  const html = read('website/index.html');
+  const { document } = parseHTML(html);
+  const section = document.getElementById('gameplay');
+  const video = 'https://youtu.be/cCfZieazjRM';
+  assert.equal(section.querySelector('a').href, video);
+  assert.ok(toMarkdown(html).includes(video));
+  assert.equal(document.querySelector('iframe, [src*="youtube"], [src*="ytimg"]'), null);
+  // Exercise just the homepage preview, without the download or language controls.
+  globalThis.document = parseHTML('<html><body>' + section.outerHTML + '</body></html>').document;
+  globalThis.location = { hash: '' };
+  try {
+    await import('../../website/site.js?page=gameplay');
+    const preview = globalThis.document.getElementById('gameplay');
+    const button = preview.querySelector('button');
+    assert.equal(button.hidden, false);
+    assert.equal(preview.querySelector('iframe'), null);
+    button.click();
+    const frame = preview.querySelector('iframe');
+    assert.equal(frame.src, 'https://www.youtube-nocookie.com/embed/cCfZieazjRM?autoplay=1&playsinline=1');
+    assert.equal(preview.querySelector('a').href, video);
+    assert.equal(preview.querySelector('button, img'), null);
+    assert.ok(read('website/privacy.html').includes('YouTube (Google)'));
+  } finally {
+    delete globalThis.document;
+    delete globalThis.location;
+  }
+});
+
 test('every page has the same menu and footer', () => {
   const chrome = (page) => {
     const html = read(`website/${page}`);

@@ -5,7 +5,7 @@ No microtransactions, ads or tracking. Simple fast paced game of skill
 
 [Play now](https://roboviolence.com/install.md#downloads)
 
-Scrap Deck Gameplay capture · Map C wall-spray preview
+Scrap Deck Gameplay capture · Map C wall-spray preview [YouTube](https://youtu.be/cCfZieazjRM)
 
 ## Deceptively simple, fast paced
 

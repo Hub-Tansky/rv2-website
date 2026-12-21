@@ -46,6 +46,8 @@ This website sets no cookies and uses no analytics or tracking. It is hosted on 
 
 We use your browser’s language preferences to choose the site language. If you choose a language yourself, we save its code in this browser’s local storage until you select Automatic or clear the site’s data. Translations are prepared in advance.
 
+Your browser sends your IP address to YouTube (Google) only when you open the video.
+
 ### Map submissions
 
 When you submit a map at roboviolence.com/submit-map.html, the submission service at submit.roboviolence.com processes:

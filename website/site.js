@@ -125,6 +125,28 @@ function setUpMenu() {
   document.addEventListener('keydown', (event) => event.key === 'Escape' && show(false));
 }
 
+// Keep the local screenshot until play. The public link also works without the embed.
+function setUpGameplay() {
+  const section = document.getElementById('gameplay');
+  if (!section) return;
+  const button = section.querySelector('button');
+  const link = section.querySelector('a');
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const player = document.createElement('iframe');
+    player.className = 'gameplay-player';
+    player.title = 'Robo Violence 2 – YouTube';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    const video = new URL(link.href).pathname.slice(1);
+    player.src = `https://www.youtube-nocookie.com/embed/${video}?autoplay=1&playsinline=1`;
+    section.querySelector('.gameplay-preview').replaceWith(player);
+    section.querySelector('.arena-caption').replaceChildren(link);
+    player.focus({ preventScroll: true });
+  });
+}
+
 // Links to the old install section of the landing page (roboviolence.com/#install) go to the install guide.
 export function movedSection(hash) {
   return hash === '#install' ? 'install.html' : null;
@@ -154,6 +176,7 @@ async function main() {
   setUpLanguage();
   globalThis.lucide?.createIcons();
   setUpMenu();
+  setUpGameplay();
   setUpDiscord();
   setUpMail();
   const downloadLinks = document.querySelectorAll('[data-download]');

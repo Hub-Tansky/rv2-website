@@ -16,13 +16,13 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 
 | path | purpose |
 |---|---|
-| `website/index.html` | Landing page: hero with the OS-detected download button, features, start steps, community links, status hook, VideoGame JSON-LD (ADR 0029, 0035) |
+| `website/index.html` | Landing page: hero with the OS-detected download button, gameplay video, features, start steps, community links, status hook, VideoGame JSON-LD (ADR 0029, 0035) |
 | `website/install.html` | Install guide: release file list, requirements and per-OS steps (ADR 0035) |
 | `website/about.html` | What the game is; credits to BaboViolent 2 |
 | `website/privacy.html` | Privacy policy (GDPR): data processed by the game, servers and website, legal basis, hosting, retention, rights (RoboViolence2 ADR 0034) |
 | `website/submit-map.html` | Map submission form: Discord sign-in, `.bvm` upload, third-party asset disclosures, agreement acceptance, receipt (ADR 0003) |
 | `website/submit-map.js` | Drives the form against the submission service at submit.roboviolence.com; loads Turnstile only after sign-in |
-| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
+| `website/site.js` | Download button and list from the GitHub releases API, Discord invite constant, mobile menu, on-demand YouTube player, icons, `/#install` redirect, contact address assembled from `data-mail` attributes |
 | `website/language.js`, `website/languages/*.json` | Browser language matching, picker, local preference and pretranslated text (ADR 0008) |
 | `website/theme.js` | Tailwind Play CDN theme for every page: palette, layout steps, page chrome and shared component classes (ADR 0035) |
 | `website/*.md` | Markdown copies of each page for AI agents, from `tools/website-markdown.mjs` |
@@ -43,11 +43,12 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `tools/build-docs.mjs` | Builds `docs.html`, `docs/<slug>.html` and `.md` copies from the vault's `10-public/` into the deployed copy (ADR 0004); also a redirect from the old `server.html` address |
 | `tests/website/docs-fixture/` | Sample vault notes for the docs build test |
 | `package.json`, `package-lock.json` | Pinned development dependencies for docs (`marked`), extraction (`linkedom`) and layout tests (`playwright-core`) |
-| `tests/website/site.test.mjs` | Installer per OS against the asset names in the game's `build.yml`, OS detection, newest release incl. pre-releases, button offer and fallback, shared chrome, privacy contact, CDN and canonical tags, sitemap, robots.txt, Markdown copies, JSON-LD |
+| `tests/website/site.test.mjs` | Installer per OS against the asset names in the game's `build.yml`, OS detection, newest release incl. pre-releases, button offer and fallback, shared chrome, gameplay video, privacy contact, CDN and canonical tags, sitemap, robots.txt, Markdown copies, JSON-LD |
 | `.github/workflows/pages.yml` | Tests on PRs, pushes and daily; deploys `website/` plus the docs built from rv2-docs to GitHub Pages from `main`, also on "Run workflow" and `repository_dispatch` `docs` (ADR 0029, 0001, 0004) |
 | `docs/decisions/` | Website ADRs ([index](docs/decisions/README.md)) |
 | [ADR 0008](docs/decisions/0008-localize-from-english-in-the-browser.md) | Browser localization and English fallback |
 | [ADR 0009](docs/decisions/0009-enable-complete-catalogs-and-preserve-explicit-scripts.md) | Complete catalogs in the picker, explicit script matching and bundled font fallback |
+| [ADR 0010](docs/decisions/0010-load-youtube-on-play.md) | Load the YouTube player only on request |
 | `AGENTS.md` | Rules for coding agents |
 | `PRODUCT.md` | Product context for design work: users, purpose, constraints, evidence on hand |
 | `DESIGN.md` | Visual system from the owner's style guide (rv2-docs vault) |

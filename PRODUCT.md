@@ -66,7 +66,8 @@ A free, open-source (GPLv3 code) continuation of BaboViolent 2 on a modern base:
 - **Those masters are concept art made with an image model, not captures of the running game.** Never label or present them as gameplay screenshots.
 - On the site: web-sized gameplay preview captures in `website/img/art/` (ADR 0007). The social preview still shows the older look.
 - Two real 1920 × 1080 captures from the Map C wall-spray review are available for the site. They show live matches with proposed sprays composited onto map surfaces; label them as gameplay previews, not released in-game art. Source details are recorded in `website/img/art/LICENSE.txt`.
-- Absent: clean gameplay screenshots without preview sprays, video, testimonials, player counts, press. Do not fabricate any of them.
+- The homepage plays the [public gameplay video](https://youtu.be/cCfZieazjRM) on demand.
+- Absent: clean gameplay screenshots without preview sprays, testimonials, player counts, press. Do not fabricate any of them.
 
 ## Product Principles
 
