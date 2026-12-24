@@ -16,3 +16,10 @@ captures with two proposed Map C wall sprays composited onto each map for review
 They are not clean release screenshots and the sprays are not represented as
 released in-game art. The source files and capture notes are in the Map C wall-spray
 review materials in the RoboViolence2 project.
+
+Linux store screenshots
+-----------------------
+
+`store/linux-*.png` are captures of the Linux build with art pack 23 in local matches
+against bots, 1400 × 980 with the top 20 pixels (a frame counter) cut off. Linux app stores
+load them by address: add a new file name instead of changing or moving one.

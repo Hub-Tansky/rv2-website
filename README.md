@@ -29,7 +29,7 @@ The static site at https://roboviolence.com, deployed to GitHub Pages from `main
 | `website/robots.txt` | Crawl rules: AI search and training crawlers named and allowed, Content Signals in every group, sitemap address (ADR 0035) |
 | `website/sitemap.xml` | Every page's canonical address (the tests check it) |
 | `website/llms.txt` | Summary and Markdown page links for AI agents (llmstxt.org) |
-| `website/img/` | `art/` contains Map C gameplay preview captures under its own licence (ADR 0005). Also holds the macOS Open Anyway screenshot, `og.png` link preview, `rv2-icon.png` app and menu icon, and `favicon.svg`. |
+| `website/img/` | `art/` contains Map C gameplay preview captures and the Linux store screenshots (`store/`, linked from the game's MetaInfo file) under its own licence (ADR 0005). Also holds the macOS Open Anyway screenshot, `og.png` link preview, `rv2-icon.png` app and menu icon, and `favicon.svg`. |
 | `website/fonts/` | Teko SemiBold and Bold plus Barlow Semi Condensed Medium and SemiBold, self-hosted under their OFL licences (ADR 0005, 0006) |
 | `worker/` | The map submission service, a Cloudflare Worker with R2 and D1 (ADR 0003): `src/` code, `migrations/` D1 schema, `test/` tests, `scripts/` one-time setup and agreement publishing |
 | `docs/ops/map-submissions.md` | Setting up, reviewing and operating map submissions |
