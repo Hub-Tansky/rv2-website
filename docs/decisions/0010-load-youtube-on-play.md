@@ -1,6 +1,6 @@
 # 0010: Load the YouTube player only on request
 
-- Status: Accepted
+- Status: Accepted, amended by 0011
 - Date: 2026-12-21
 - Affects: [Homepage](../../website/index.html), [site script](../../website/site.js), [privacy policy](../../website/privacy.html)
 

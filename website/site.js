@@ -142,7 +142,6 @@ function setUpGameplay() {
     const video = new URL(link.href).pathname.slice(1);
     player.src = `https://www.youtube-nocookie.com/embed/${video}?autoplay=1&playsinline=1`;
     section.querySelector('.gameplay-preview').replaceWith(player);
-    section.querySelector('.arena-caption').replaceChildren(link);
     player.focus({ preventScroll: true });
   });
 }

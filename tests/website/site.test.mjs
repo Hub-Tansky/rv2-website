@@ -155,7 +155,12 @@ test('the homepage loads the YouTube player only on play and keeps a direct link
   const html = read('website/index.html');
   const { document } = parseHTML(html);
   const section = document.getElementById('gameplay');
-  const video = 'https://youtu.be/cCfZieazjRM';
+  const video = 'https://youtu.be/xFF0FHKRV0w';
+  const caption = (section) => section.querySelector('.arena-caption').textContent.trim().replace(/\s+/g, ' ');
+  assert.equal(caption(section), 'Gameplay YouTube');
+  const thumbnail = section.querySelector('img').getAttribute('src');
+  assert.equal(document.querySelector('link[rel="preload"][as="image"]').getAttribute('href'), thumbnail);
+  assert.ok(existsSync(new URL('website/' + thumbnail, root)));
   assert.equal(section.querySelector('a').href, video);
   assert.ok(toMarkdown(html).includes(video));
   assert.equal(document.querySelector('iframe, [src*="youtube"], [src*="ytimg"]'), null);
@@ -170,7 +175,8 @@ test('the homepage loads the YouTube player only on play and keeps a direct link
     assert.equal(preview.querySelector('iframe'), null);
     button.click();
     const frame = preview.querySelector('iframe');
-    assert.equal(frame.src, 'https://www.youtube-nocookie.com/embed/cCfZieazjRM?autoplay=1&playsinline=1');
+    assert.equal(frame.src, 'https://www.youtube-nocookie.com/embed/xFF0FHKRV0w?autoplay=1&playsinline=1');
+    assert.equal(caption(preview), 'Gameplay YouTube');
     assert.equal(preview.querySelector('a').href, video);
     assert.equal(preview.querySelector('button, img'), null);
     assert.ok(read('website/privacy.html').includes('YouTube (Google)'));

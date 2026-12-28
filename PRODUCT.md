@@ -64,10 +64,9 @@ A free, open-source (GPLv3 code) continuation of BaboViolent 2 on a modern base:
 - Real: release data from the GitHub API (newest v0.0.6, pre-release, 2026-11-15), three platforms, open source repository, Discord community.
 - Approved art masters in the style guide's `images/`: four map views and tile sheets, 17 faces, skin masters, weapon sheets, flag and pod, HUD look, team and weapon select, palette, Teko sample, tiled texture previews. Paths and decisions: its `11-approved-masters.md`.
 - **Those masters are concept art made with an image model, not captures of the running game.** Never label or present them as gameplay screenshots.
-- On the site: web-sized gameplay preview captures in `website/img/art/` (ADR 0007). The social preview still shows the older look.
-- Two real 1920 × 1080 captures from the Map C wall-spray review are available for the site. They show live matches with proposed sprays composited onto map surfaces; label them as gameplay previews, not released in-game art. Source details are recorded in `website/img/art/LICENSE.txt`.
-- The homepage plays the [public gameplay video](https://youtu.be/cCfZieazjRM) on demand.
-- Absent: clean gameplay screenshots without preview sprays, testimonials, player counts, press. Do not fabricate any of them.
+- The homepage plays the [public gameplay video](https://youtu.be/xFF0FHKRV0w) on demand over a full-frame screenshot supplied by the owner.
+- The Wasteland backdrop shows proposed wall sprays composited onto a live match. Source details are recorded in `website/img/art/LICENSE.txt`. The social preview still shows the older look.
+- Absent: testimonials, player counts, press. Do not fabricate any of them.
 
 ## Product Principles
 

@@ -1,6 +1,6 @@
 {
   "name": "Robo Violence 2 website",
-  "updated": "2026-12-11",
+  "updated": "2026-12-28",
   "colors": {
     "ink": "#15191b",
     "panel": "#1e2425",
@@ -24,8 +24,8 @@
     "panel": { "background": "panel", "border": "line", "bevel": "10px" }
   },
   "homepageMedia": {
-    "scrapDeck": "website/img/art/gameplay-scrap-deck.webp",
+    "gameplay": "website/img/art/gameplay.webp",
     "wasteland": "website/img/art/gameplay-wasteland.webp",
-    "description": "Real game captures with proposed Map C wall sprays composited for review; label as gameplay previews."
+    "description": "The gameplay video uses a full-frame screenshot. The Wasteland backdrop includes proposed Map C wall sprays."
   }
 }

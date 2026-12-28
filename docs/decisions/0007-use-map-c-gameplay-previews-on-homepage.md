@@ -1,6 +1,6 @@
 # 0007: Use labeled Map C gameplay previews on the homepage
 
-- Status: Accepted
+- Status: Accepted, amended by 0011
 - Date: 2026-12-11
 - Affects: `website/index.html`, `website/img/art/`, `PRODUCT.md`, `DESIGN.md`
 
