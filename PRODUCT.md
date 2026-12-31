@@ -36,7 +36,7 @@ A free, open-source (GPLv3 code) continuation of BaboViolent 2 on a modern base:
 - Community lives on Discord (players, bug reports, release news); bugs and ideas also go to GitHub issues.
 - Anyone can host a game server; that guide is a docs page now, not `server.html`.
 - Map submissions: Discord sign-in, `.bvm` upload, third-party asset disclosure, agreement acceptance (text lives only in R2).
-- Backlog: `ROBO-NNN` items in the rv2-docs vault.
+- Backlog: `ROBO-NNN` items in OpenBoard on the owner's Mac.
 
 ## Capabilities and Constraints
 
