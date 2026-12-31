@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 13 December 2026
+Last updated: 31 December 2026
 
 In short: Robo Violence 2 has no accounts, no analytics, no advertising, no telemetry and no crash reporting. To play online, the game servers need your IP address and see the nickname and chat messages you choose. If you submit a map, we keep your Discord user ID and username with the map, as a record of the licence you gave. We keep as little of this as possible, for as short as possible, and never sell it.
 
@@ -26,7 +26,7 @@ Each official server writes a technical log: players joining and leaving (by nic
 
 ### Bans
 
-If a player is banned for cheating or abuse, the server stores the nickname, the IP address and the date of the ban, so the ban can be enforced. To let an administrator ban someone who has already left, each server also keeps the nicknames and IP addresses of its last 50 players in memory only; they are gone when the server restarts. So that bans can be shared between servers, anyone who runs a Robo Violence 2 server, or any program that connects to the master server, can request this list from a public server through the master server.
+If a player is banned for cheating or abuse, the server stores the nickname, the IP address and the date of the ban, so the ban can be enforced. To let an administrator ban someone who has already left, each server also keeps the nicknames and IP addresses of its last 50 players in memory only; they are gone when the server restarts.
 
 When you join a public server, that server asks the master server whether your IP address is on the shared ban list. The master server only compares it with the list and doesn't store it.
 
@@ -98,7 +98,6 @@ Map submissions are processed by Cloudflare, Inc. (USA) on our behalf: the servi
 We do not sell or share your personal data for advertising. Recipients are:
 
 - **Other players** on the same server see your nickname, chat messages, team and score.
-- **Anyone who runs a Robo Violence 2 server**, or any program that connects to the master server, can see the nicknames and IP addresses of a public server's last 50 players; the feature exists to issue shared bans (see section 2, Bans).
 - **Our hosting providers**, acting on our behalf: netcup GmbH (game and master servers), Backblaze (encrypted backups), GitHub (website, art pack download), Cloudflare (map submissions).
 
 Anyone can run their own Robo Violence 2 server. If you join a server that is not run by us, its operator is responsible for the data it processes, and this policy does not cover it.
