@@ -4,6 +4,8 @@ Last updated: 31 December 2026
 
 In short: Robo Violence 2 has no accounts, no analytics, no advertising, no telemetry and no crash reporting. To play online, the game servers need your IP address and see the nickname and chat messages you choose. If you submit a map, we keep your Discord user ID and username with the map, as a record of the licence you gave. We keep as little of this as possible, for as short as possible, and never sell it.
 
+If you report a player or content by email, we receive your email address and what you write.
+
 ## 1. Who is responsible
 
 This policy explains how the Robo Violence 2 project ("we") processes personal data when you use the game Robo Violence 2 (the "Game"), the official servers at roboviolence.com and this website. We process personal data under the General Data Protection Regulation (EU) 2016/679 (GDPR) and applicable national data protection law.
@@ -59,6 +61,10 @@ When you submit a map at roboviolence.com/submit-map.html, the submission servic
 
 If we accept your map and publish it, the name to credit is shown with it.
 
+### Reports by email
+
+When you report a player or content from the match menu, the Game prepares a draft in your own email app, or text that you can copy. The draft holds the nickname of the player you report, your nickname, the server name, the map name and the time. The Game doesn't send it: we receive a report only when you send the email yourself. We then also see your email address and anything you add to the email.
+
 ### On your computer
 
 Your nickname, settings, screenshots and any game server data you create stay on your computer. The Game doesn't send them to us.
@@ -67,6 +73,7 @@ Your nickname, settings, screenshots and any game server data you create stay on
 
 - **Providing the online game you ask to join** (Art. 6(1)(b) GDPR): connecting you to a server, showing your nickname and chat to other players, sending you the server list.
 - **Map submissions** (Art. 6(1)(b) GDPR): receiving your map and the licence you grant under the submission agreement, reviewing it and crediting you. Keeping the acceptance record after that, so we can show what licence a map was given under, is in our legitimate interest (Art. 6(1)(f) GDPR) in defending the project's right to distribute it.
+- **Reports by email** (Art. 6(1)(f) GDPR): reading your report, acting on it and answering you is in our legitimate interest in keeping the Game safe and its rules respected.
 - **Legitimate interests** (Art. 6(1)(f) GDPR): keeping the servers secure and fair, keeping bots and spam out of the map submission form, enforcing bans, finding faults (server logs), protecting the admin interface (audit log), keeping backups, and running this website.
 
 The anti-cheat checks can automatically remove a player from a match. This only affects that match; a ban is always decided by an administrator.
@@ -78,6 +85,8 @@ The official game servers and the master server run on a server rented from netc
 This website is hosted by GitHub, Inc. (USA), which participates in the EU-U.S. Data Privacy Framework.
 
 Map submissions are processed by Cloudflare, Inc. (USA) on our behalf: the service runs on Cloudflare Workers, and the files and records are stored in Cloudflare R2 and D1 restricted to the EU jurisdiction. Cloudflare participates in the EU-U.S. Data Privacy Framework. Sign-in goes through Discord Inc. (USA), under Discord's own privacy policy.
+
+Report emails are stored in a Gmail mailbox run by Google, which participates in the EU-U.S. Data Privacy Framework.
 
 ## 5. How long we keep it
 
@@ -92,6 +101,7 @@ Map submissions are processed by Cloudflare, Inc. (USA) on our behalf: the servi
 - Map submissions we don't accept: deleted automatically one year after the submission.
 - Copies of the submission database, for recovery: 35 days.
 - The sign-in cookie: 2 hours.
+- Report emails: deleted within one year after we receive them.
 
 ## 6. Who receives the data
 
@@ -99,6 +109,7 @@ We do not sell or share your personal data for advertising. Recipients are:
 
 - **Other players** on the same server see your nickname, chat messages, team and score.
 - **Our hosting providers**, acting on our behalf: netcup GmbH (game and master servers), Backblaze (encrypted backups), GitHub (website, art pack download), Cloudflare (map submissions).
+- **Google**, which runs the mailbox that receives report emails.
 
 Anyone can run their own Robo Violence 2 server. If you join a server that is not run by us, its operator is responsible for the data it processes, and this policy does not cover it.
 
