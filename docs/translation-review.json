@@ -20,13 +20,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "8e587327f7eb665f5edad4dc87d94634d5dee8f65ff73f1a044c8527aab149cf"
+      "catalogSHA256": "a650f623ad128ed5889b7aa9999df62cbe2bf7d7487faef81b05982c3ec49c23"
     },
     {
       "code": "sq",
@@ -36,13 +36,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "43763d40a0bf8910654b73d709b88962240c9e21e6bf4ac65d8de640b73a92c7"
+      "catalogSHA256": "6b4041c22cec65f9618dd544ff94af8995169b896a89e5cd6bfb2b1fcdc7a46a"
     },
     {
       "code": "eu",
@@ -52,13 +52,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "512836fa1f9ecf225b52f07d9e00e681f840d3e4f41a712aea54498d44c707eb"
+      "catalogSHA256": "1aee77dfde4a3dcb8fd6c42623b7080832f3807c15a6b35eb072378e769b91fb"
     },
     {
       "code": "bs",
@@ -68,13 +68,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "fbc5fa1aff3294b3c1e9dcf209bd2ae314503ca047a26b2114034ca5b079e30a"
+      "catalogSHA256": "55150a525ab79d96f7037e09f20be3f6aa3f464edfcb272dae51a4fdb5f203a4"
     },
     {
       "code": "kea",
@@ -84,8 +84,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -257,7 +257,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "e9e5451c4b936c1fe2771d3dc9f5d1e10f74aaf0dad97233d9e387e76d884a80"
+      "catalogSHA256": "94c3320ac6d15f84afde375d170423f3b2eb65fbfe0faa1dbbf676a93544219d"
     },
     {
       "code": "ca",
@@ -267,13 +267,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "d69795d1712d88799e13d5b94fd27a0b1251e72f7f713b7bba8452c0c101e03d"
+      "catalogSHA256": "fa5ac07a57f6b57771092489d97ea7d43fdb29c3ae9f62cfbf78a2461fb6e44d"
     },
     {
       "code": "ceb",
@@ -283,8 +283,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -460,7 +460,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "7e202d1c3e201499e8ffd6e99ea94206e0e94a69564ad226755c9c2402f000d2"
+      "catalogSHA256": "f8c50179f7e44accb97ec7b33d95ad7d7ef4eac0ce2b6e3ca3ea2c729991fb60"
     },
     {
       "code": "hr",
@@ -470,13 +470,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "ff3a935ed91f2e9fa39fd86dfbed44387c6fb6207c8560c2ddfc671d9dbd94c1"
+      "catalogSHA256": "4adac9b4bacb8bfc77edd1ce28be20f66de971d4a4e2ae66434012335381b7ef"
     },
     {
       "code": "cs",
@@ -486,13 +486,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions; cookie wording neutralized.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "64a7c730c91427388c8acbf0339e332d54fa552b9667f5db0e756b049e01c1c9"
+      "catalogSHA256": "dc17fca64a0804c01dfb25826e8e776c992da85316fdf0106f446210f9186322"
     },
     {
       "code": "da",
@@ -502,13 +502,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "19847cb1fc95635ee596bf861e538bdb87e5babaaa1b36c10fdbf49b3a4b8edc"
+      "catalogSHA256": "e726242976237d2b6ff1afe426a0c03e94c3aa2706433097c260643016740ab6"
     },
     {
       "code": "en",
@@ -525,13 +525,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "901d09e9e553f63cdebeca8733b737fdf05ae484b71073471f02744afa6150c8"
+      "catalogSHA256": "108164e2f601d6430d6f3129652ca2cc02a1abdd22128b064967c6071be4729e"
     },
     {
       "code": "fo",
@@ -541,8 +541,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.2-astra independent worker; accepted by primary reviewer; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -714,7 +714,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "9d52dc1071aadea44391c3ec95f46e99811d2c92ba7ba941d11bb42e8d6d2571"
+      "catalogSHA256": "b7d3cdab128d9c6cde79d7288d884948de09ccc24680ea221f32e1d637dce967"
     },
     {
       "code": "fil",
@@ -724,13 +724,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "85ab9e9d96f1a9d8bf492c857737f5ff86e56ff4d1a3c5d68fb86a9a9e6a91d4"
+      "catalogSHA256": "7533cac1adecec3609a19da8bf1d1462a5b42582cda31e47d1fe4503da0b35f9"
     },
     {
       "code": "fi",
@@ -740,13 +740,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "cb5980e180427a39bd9def9c6fd8b6595fb6fad20e071586dc53484bb8462e42"
+      "catalogSHA256": "6aee8b76169fe1f5a56d1ea7309cb5b942f6262c9cbed0b66868eb4984e688dc"
     },
     {
       "code": "fr",
@@ -756,13 +756,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "70e8e03725bc517c1a83ba48fc3afd81f331562ddd377c1abab4f8925cee1e06"
+      "catalogSHA256": "0dbb1797eedec0f51b881cd6605025a0b30afc622269dc56db192e64feb4c41c"
     },
     {
       "code": "gl",
@@ -772,13 +772,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "43ab60c91bcbcc02f601b494aeab2bfc6960a08c624781c84f1b04fda10d6993"
+      "catalogSHA256": "adf12e6457741abf7f3e35ef451436fb87d3d85c6898ac563816281e51ed8e13"
     },
     {
       "code": "de",
@@ -788,13 +788,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "5520b73f751f213f9cf3b8a392d0e0b824a109cf6e66d3297971e3efab34f058"
+      "catalogSHA256": "a6d53e821cad6d9a95c52e45d0b2a015e05d02f893c33e3f2c3b5ddc77b4c5f8"
     },
     {
       "code": "hi-latn",
@@ -804,13 +804,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "b463c8283a72d28aa9915e57a4d3b096c161b15296b410eba2fbcdec78db78a3"
+      "catalogSHA256": "01164f173cc6e86e71dbf088af71edba47edcf2551d0da084a8bda6d46ec573f"
     },
     {
       "code": "hu",
@@ -820,13 +820,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex primary agent",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; map-size wording smoothed.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "898a135a6f21942a3048dd233ca7429e14482b19c7a8807f0ca0f1e1efc8ee8b"
+      "catalogSHA256": "f69c6661d217c7f46e81232e10dbecb6b31ae64dc7d835636d4a1ee9599a9722"
     },
     {
       "code": "is",
@@ -836,13 +836,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "558ddcbd70b88881a23ea0698c8a0c241ba46ed4e8c34f71df0ebb5bf93d1b24"
+      "catalogSHA256": "a88f3e554437fd003dccf63f2de499aa64768a9c208bee1d809896509d3a9508"
     },
     {
       "code": "id",
@@ -852,13 +852,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "84d8fa9d8bc2b0bba3b632712fc7959f3e45f156fddd30d666bc6696cce2315a"
+      "catalogSHA256": "07ad66ba61a4049451ee72f0f2545f1e41c971d5010deca715f61e6bee13a717"
     },
     {
       "code": "ia",
@@ -868,13 +868,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "19e2706c6aacb936d90b807570a74736cb5ce8178f1ba13ea4af07ff8eebe057"
+      "catalogSHA256": "bb05e294e7787bdfb64b6dc3462e54a5712b0d5658db72daab9ae700ed1fcd3e"
     },
     {
       "code": "ie",
@@ -884,8 +884,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -1057,7 +1057,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "3a69fbdd5685c25c392e2192b2c44469b2464c7bb12fd18e632c640cecc60f1b"
+      "catalogSHA256": "f974cd53e0eba7169cf4f3352be08f89aec2647e2b822f8ace1ac45b57817ba0"
     },
     {
       "code": "ga",
@@ -1067,8 +1067,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.3-astra; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -1248,7 +1248,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "085f45359220cf859d4a943905c3b53a0c0a23ae012f923898d70ee22ac0af03"
+      "catalogSHA256": "61fe94499761e7ac0f7d5cddf5fc17ee594307861658366d49ba889fdaf66998"
     },
     {
       "code": "it",
@@ -1258,13 +1258,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex primary agent",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; crediting wording clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "e2dbc18e91941c82cce4c73a25ca3faa10dd2768da11ee7684e076e16b18ff8b"
+      "catalogSHA256": "439403f4d9f57086841663f15f6501281e55ae406a21c59e58266dad0bf4b69c"
     },
     {
       "code": "jv",
@@ -1274,8 +1274,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -1449,7 +1449,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "0f5e3beb1b470c05588ebc85bc870d22960068d7e5a1a1af5a83bc4c75d29414"
+      "catalogSHA256": "cd9de8f868f583635fe66142367d63cb4385fe026108d8e9bf062e9ea65f193d"
     },
     {
       "code": "ku",
@@ -1459,8 +1459,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -1632,7 +1632,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "e5bcf59c841d1a1b72834049592e9f9984cbd0036d7c2e6fb1ad9714fc2d8e14"
+      "catalogSHA256": "c575d885630a75638c0e76e896c3572a376f579dda97fc36d0dbdeede2d584e7"
     },
     {
       "code": "lv",
@@ -1642,13 +1642,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "1611fd83e85b2b9ede3daf4c2d7e14eb0b1e7187bf628b6deadcbc6a4a168edd"
+      "catalogSHA256": "f56bf5f07d14f873404c17ebc863c489b91926d89f1c794e64101461d14becfe"
     },
     {
       "code": "lt",
@@ -1658,13 +1658,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "aa23463f6909180894442036ccc6ef0fe020b66a373522e8f1e3710aa1aadd5d"
+      "catalogSHA256": "7bd9660a4332116b7be534b0f9bb37a137e4039baef143e3b650673a81349186"
     },
     {
       "code": "nds",
@@ -1674,8 +1674,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.2-astra independent worker; accepted by primary reviewer; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -1850,7 +1850,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "d8cbcbaa59008c6f226b52e2cfdf4eb9b8f1e77b3d83fe2bc6dc413b6148886b"
+      "catalogSHA256": "4fd0aaa822a50eea4734a48fa336d2c43e2eae10882c361420049e1a4f37509a"
     },
     {
       "code": "lb",
@@ -1860,13 +1860,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "7ff1e26b89e9062e60be90d1ecbdd93d04c284ad289e50e7829e32b43b4d1ac8"
+      "catalogSHA256": "83be1e5e62e34d06c70e94bf31be36548f5669a5f91e68220830e5c757888abd"
     },
     {
       "code": "ms",
@@ -1876,13 +1876,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "96fcca7eb8914cbda9f06ac17cb0d0042b4cfd1cb0d88e1e68f39b7d8d1304df"
+      "catalogSHA256": "d88f764632917c2f076b5fb993c0bc106873409d91a670b3b6c39d817118b076"
     },
     {
       "code": "mi",
@@ -1892,8 +1892,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -2077,7 +2077,7 @@
         "nativeReview": "pending",
         "catalogEntriesRead": 523
       },
-      "catalogSHA256": "2575110c1f2e15478568be9eda1f85ec2ea7bb3e512229f5c68c4b0d93ffe893"
+      "catalogSHA256": "c72d6d0e423224e88f435b723aaddccff42f81749a487e3b2d5dd38cc44ae8d4"
     },
     {
       "code": "nd",
@@ -2087,8 +2087,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.2-astra independent worker; accepted by primary reviewer; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -2267,7 +2267,7 @@
         },
         "nativeReview": "pending"
       },
-      "catalogSHA256": "c0b10e2ebac0b3997dfd66bb5809faae4bc788101d7bdccbfa4e2198b1abdd23"
+      "catalogSHA256": "abd9771845f0edc8169fa1b8c185976277c896f54a179872cde40fc2d4d2b5e0"
     },
     {
       "code": "no",
@@ -2277,13 +2277,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "a75767d0e0666312ad8673226e0c6877a7a12498e6cb4376b21489f16e92973a"
+      "catalogSHA256": "a6db9225c5448351b22dcd6881680b357a83fa1d8a03b96c3febcb0d7bcc7357"
     },
     {
       "code": "nb",
@@ -2293,13 +2293,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "96339190ec72a13f4275de61f0d3920790de218662fd18aa73d262d94cab7d92"
+      "catalogSHA256": "6a2a42dc719fd0ab2b995794a09b00dbc868a6466e0b51cdf14bb08489dac695"
     },
     {
       "code": "nn",
@@ -2309,13 +2309,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex primary agent",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent agent spot review of 22 guide, privacy, submission and admin entries; provider and imperative wording clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "cd3a13532c075e4e59cff02d4e9b83700dca0762ae96018e1ff9102b5b9f6a9d"
+      "catalogSHA256": "1da2470f5d4d577e7a99ab117d449974f6f55dde72e4984f45e874a2d8cb5ef9"
     },
     {
       "code": "oc",
@@ -2325,8 +2325,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.3-astra; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -2508,7 +2508,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "27a8ffb0b2d08cef7bebd1e796c0d8b061d03db813760a548eb895c54d6d2cd2"
+      "catalogSHA256": "d293d1993eed015f37752a0b871d3c9ef77ba595fcce04b696c35158a927f02a"
     },
     {
       "code": "pl",
@@ -2518,13 +2518,13 @@
       "state": "complete-machine-draft",
       "translator": "Existing Polish catalog, preserved",
       "nativeReview": "pending",
-      "total": 527,
-      "translated": 527,
+      "total": 526,
+      "translated": 526,
       "uncertain": 0,
       "invalid": 0,
       "review": "Existing machine-translated catalog preserved as requested; native review pending. Existing localized name spelling retained.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "0685fbe357550d35146d35c597cbcbaa1bb0b34c60cda1597a0341a4feabca09"
+      "catalogSHA256": "e878f4a05974945de84ecd4119fa33c65f5497aeaf5fca136135bcd03f7bd666"
     },
     {
       "code": "pt",
@@ -2534,13 +2534,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 3",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "020af0f8321784103c2110c484c8289fc8335b1c7f3778b12f2939e9ec7e75cb"
+      "catalogSHA256": "3f2800c8e380224f10e5ff58d6b4d10c7a9bebd91494bb23e3ca1860cdddcdfb"
     },
     {
       "code": "ro",
@@ -2550,13 +2550,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex primary agent",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent agent spot review of 22 guide, privacy, submission and admin entries; integrated-server terminology clarified.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "17251c6c2a3764e0f3c8e9c8a7b8df2b8491d44fb1b9747438451a3f556a1f16"
+      "catalogSHA256": "91cdc5c9c08e2d129f54a67a3d4c827dc5ebd6d8b35379c80a1a7276a94b51fe"
     },
     {
       "code": "rm",
@@ -2566,8 +2566,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.2-astra independent worker; accepted by primary reviewer; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -2743,7 +2743,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "bba2f8a37c18205ba3f0a83591767fd9cb2d54ecaa37e98e3cc16d73c30d5626"
+      "catalogSHA256": "42fa2ebe0a8c72fc4a6ed5009617d302b4670b489dba3e66d02c9e5789669850"
     },
     {
       "code": "sr-latn",
@@ -2753,13 +2753,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "1deab32fe8f47371d1a73eda21e9678af0968b651c5b8ed015e1993929d3a1f2"
+      "catalogSHA256": "4de490149af3382716a2c8181d1989f4b749acc675326c988da429c8e9b33bc3"
     },
     {
       "code": "sl",
@@ -2769,13 +2769,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "2696e5e637bc39c6ccc0ab45ccd5834a74855f82b9bc76f11cb6eddd055a17b2"
+      "catalogSHA256": "5c0c113c8bae03798fc85423a432eeb48506dda63d414cdab60b5ffd8c3aedd6"
     },
     {
       "code": "so",
@@ -2785,8 +2785,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by primary Codex reviewer, independent of translation worker; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -2960,7 +2960,7 @@
         ],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "18fc10e56b8da6c3317212516c3e6d888f4b2ab9f706147a0fdf3e1f7915a5d1"
+      "catalogSHA256": "bf56349b0ada4d33dd11ad20ed8170f83c776384caf06237a1101b2e01f8c37d"
     },
     {
       "code": "es",
@@ -2970,13 +2970,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of installation, retention, rights, age, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "18ab50a14dab770be36f091c84c102908aea14f409094ce14a8559d79fbfc2ec"
+      "catalogSHA256": "231d258c8d0acd7cc404868970431c9178b34e1efce1b1dc2e16895a2b875410"
     },
     {
       "code": "sw",
@@ -2986,13 +2986,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 1",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "bc276db96171faef15f053be0c2750cfe64b31ad99d029a73e1b88678ded351b"
+      "catalogSHA256": "fd2ad65ba49ea115fb35ba96711fea4425397f1e9e4bb939d76d42636a7bec39"
     },
     {
       "code": "sv",
@@ -3002,13 +3002,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Primary agent source comparison of privacy, submission and admin conditions.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "17f31021944276733216a26f3cc6b392e972440dee8766510642b3f705123c76"
+      "catalogSHA256": "94d97a0fd95e4f6b8dd0d9a78d1432bc39da47b978b04e11a96e20167b2f0552"
     },
     {
       "code": "gsw",
@@ -3018,8 +3018,8 @@
       "state": "complete-machine-draft",
       "translator": "Codex alternate-model translation worker (gpt-6.2-astra)",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent review and 26 target-first backtranslations by gpt-6.2-astra independent worker; accepted by primary reviewer; selected backtranslations and review findings are recorded in secondPass. Native review pending.",
@@ -3191,7 +3191,7 @@
         "acceptedCorrections": [],
         "nativeReview": "pending"
       },
-      "catalogSHA256": "680cc5e85e958938f61888ce5306f4289070b130f15ab2532ae9b3e006a26b29"
+      "catalogSHA256": "4ff0f41ca42ea7cbddf72ba202df773cc82b8e31e800ce6fa0c233891b7c955a"
     },
     {
       "code": "tr",
@@ -3201,13 +3201,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex translation worker 2",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Author meaning review; independent and native-speaker review pending.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "2083099726de88aec2b88519c448516604ed28f40d1a6fa6efd93f06d2e60f98"
+      "catalogSHA256": "5169862367d0d505b3c4c22de70caf46859595dc60ff62e1dc2f4ee6a4dff07f"
     },
     {
       "code": "sk",
@@ -3217,13 +3217,13 @@
       "state": "complete-machine-draft",
       "translator": "Codex primary agent",
       "nativeReview": "pending",
-      "total": 528,
-      "translated": 528,
+      "total": 527,
+      "translated": 527,
       "uncertain": 0,
       "invalid": 0,
       "review": "Independent agent spot review of 47 guide, privacy, submission and admin entries; acceptance-record tense and cookie wording corrected.",
       "blindSemanticReview": "Six critical privacy, submission and admin messages checked from target text without English source; facts compared with source by primary agent.",
-      "catalogSHA256": "ac8c89a29ae78b603822c8fd80bc3598a1c69a8f878b2dd9bcc2daf975561b91"
+      "catalogSHA256": "685be1cfaad0dbb2d7a4c08db79b0cdf5d723ddfd137a37a41ac263be822ee15"
     }
   ],
   "validation": {
