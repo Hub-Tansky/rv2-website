@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
 In short: Robo Violence 2 has no accounts, no analytics, no advertising, no telemetry and no crash reporting. To play online, the game servers need your IP address and see the nickname and chat messages you choose. If you submit a map, we keep your Discord user ID and username with the map, as a record of the licence you gave. We keep as little of this as possible, for as short as possible, and never sell it.
 
